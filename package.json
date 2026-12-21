@@ -8,5 +8,6 @@
     "discord.js": "^14.28.1",
     "dotenv": "^18.0.10",
     "mysql2": "^3.27.0"
-  }
+  },
+  "license": "MIT"
 }
