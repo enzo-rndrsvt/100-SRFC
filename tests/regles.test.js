@@ -1,7 +1,7 @@
 // Lancer : npm test
 const test = require('node:test');
 const assert = require('node:assert');
-const { calculerPoints, classement, saisonDe, dateParis } = require('../pronos/regles');
+const { verdict, calculerPoints, classement, saisonDe, dateParis } = require('../pronos/regles');
 
 const bareme = { scoreExact: 3, bonEcart: 2, bonResultat: 1 };
 const pts = (pd, pe, sd, se) => calculerPoints({ dom: pd, ext: pe }, { dom: sd, ext: se }, bareme);
@@ -14,6 +14,11 @@ test('points', () => {
   assert.strictEqual(pts(0, 0, 1, 1), 2); // nul trouvé
   assert.strictEqual(pts(2, 1, 1, 2), 0); // raté
   assert.strictEqual(pts(1, 1, 1, 0), 0); // nul pronostiqué, victoire au final
+});
+
+test('verdict : ligne du barème, même si deux lignes valent autant de points', () => {
+  const v = (pd, pe, sd, se) => verdict({ dom: pd, ext: pe }, { dom: sd, ext: se });
+  assert.deepStrictEqual([v(2, 1, 2, 1), v(2, 0, 3, 1), v(1, 0, 3, 1), v(2, 1, 1, 2)], ['scoreExact', 'bonEcart', 'bonResultat', null]);
 });
 
 test('classement : points puis scores exacts', () => {

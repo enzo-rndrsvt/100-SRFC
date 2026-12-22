@@ -3,15 +3,18 @@
 // Les admins saisissent les dates en heure de Paris, quel que soit le fuseau du serveur qui fait tourner le bot.
 process.env.TZ = 'Europe/Paris';
 
-// prono et score : { dom, ext }. bareme : config.points.
-function calculerPoints(prono, score, bareme) {
+// prono et score : { dom, ext }. Renvoie la ligne du barème gagnée, ou null si c'est raté.
+function verdict(prono, score) {
   const ecartProno = prono.dom - prono.ext;
   const ecartScore = score.dom - score.ext;
-  if (prono.dom === score.dom && prono.ext === score.ext) return bareme.scoreExact;
-  if (ecartProno === ecartScore) return bareme.bonEcart;
-  if (Math.sign(ecartProno) === Math.sign(ecartScore)) return bareme.bonResultat;
-  return 0;
+  if (prono.dom === score.dom && prono.ext === score.ext) return 'scoreExact';
+  if (ecartProno === ecartScore) return 'bonEcart';
+  if (Math.sign(ecartProno) === Math.sign(ecartScore)) return 'bonResultat';
+  return null;
 }
+
+// bareme : config.points.
+const calculerPoints = (prono, score, bareme) => bareme[verdict(prono, score)] ?? 0;
 
 // lignes : pronos des matchs terminés { user_id, buts_dom, buts_ext, score_dom, score_ext }.
 // ajustements : bonus et pénalités des admins { user_id, points }, comptés dans les points.
@@ -52,4 +55,4 @@ function dateParis(texte) {
   return date.getDate() === j && date.getMonth() === mo - 1 && date.getHours() === h ? date : null;
 }
 
-module.exports = { calculerPoints, classement, saisonDe, dateParis };
+module.exports = { verdict, calculerPoints, classement, saisonDe, dateParis };

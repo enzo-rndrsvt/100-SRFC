@@ -7,6 +7,7 @@ Bot Discord autour du Stade Rennais FC. Première fonctionnalité : les pronos s
 **Pronos**
 - Avant chaque match du SRFC (Ligue 1, coupes, Europe, amicaux), le bot poste un message dans le salon des pronos, jusqu'à 3 jours avant, en mentionnant un rôle.
 - Les membres cliquent sur **Faire mon prono** et entrent leur score. Ils peuvent le modifier jusqu'au coup d'envoi, puis le bouton se grise.
+- Chaque prono validé donne un ticket de match en image, visible seulement par son auteur. Après le match, `/ticket` l'affiche tamponné, pour tout le salon.
 - Après le match, le bot poste le score, le prono de chacun et les points gagnés.
 - Un match reporté met à jour son message. Un match annulé ne compte plus.
 
@@ -32,6 +33,7 @@ Les matchs et les scores viennent de l'API publique d'ESPN (non officielle, sans
 | `/matchs` | Derniers résultats et prochains matchs |
 | `/classement` | Classement de la saison, ou d'une saison passée |
 | `/mes-pronos` | Ses pronos, ses points et ses bonus/pénalités |
+| `/ticket` | Le ticket d'un de ses pronos, tamponné après le match |
 | `/conditions` | Conditions d'utilisation |
 | `/confidentialite` | Politique de confidentialité |
 
@@ -138,11 +140,13 @@ index.js            point d'entrée : charge les commandes et les événements
 config.json         réglages
 commands/
   general/          help, matchs, conditions, confidentialite
-  pronos/           admin, classement, mes-pronos
+  pronos/           admin, classement, mes-pronos, ticket
 events/             ready (démarrage, synchro), interactionCreate (commandes, boutons, fenêtres)
 pronos/
   index.js          déroulé d'un match : publication, fermeture, récap, synchro, statut du bot
   regles.js         points, classement, saison, dates
+  ticket.js         dessin du ticket de match
+assets/             police du ticket et sa licence
 lib/
   db.js             requêtes MySQL, création et migration des tables
   espn.js           appel à l'API ESPN

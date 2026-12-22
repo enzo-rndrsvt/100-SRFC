@@ -7,6 +7,7 @@ const config = require('../config.json');
 const db = require('../lib/db');
 const { getMatchs } = require('../lib/espn');
 const { calculerPoints } = require('./regles');
+const { ticket } = require('./ticket');
 const { signalerErreur } = require('../lib/erreurs');
 
 let logo = null; // logo du club, mis à jour à chaque synchro ESPN
@@ -181,9 +182,17 @@ async function enregistrer(interaction) {
   const m = await matchOuvert(interaction);
   if (!m) return ferme(interaction);
   await db.setProno(m.id, interaction.user.id, Number(dom), Number(ext));
-  await interaction.reply({
+  await interaction.deferReply({ flags: MessageFlags.Ephemeral });
+  const files = [];
+  try {
+    files.push(await ticket({ ...m, buts_dom: Number(dom), buts_ext: Number(ext) }, interaction));
+  } catch (err) {
+    // Le prono est déjà enregistré : sans ticket, on confirme quand même.
+    await signalerErreur(interaction.client, 'Ticket non dessiné', err);
+  }
+  await interaction.editReply({
     content: `✅ Prono enregistré : **${m.domicile} ${Number(dom)} - ${Number(ext)} ${m.exterieur}**. Modifiable jusqu'au coup d'envoi (<t:${ts(m.date)}:R>).`,
-    flags: MessageFlags.Ephemeral,
+    files,
   });
 }
 
