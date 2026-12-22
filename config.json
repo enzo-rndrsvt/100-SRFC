@@ -4,8 +4,5 @@
     "bonEcart": 2,
     "bonResultat": 1
   },
-  "salonPronos": "1584309041096822824",
-  "rolePronos": "1584333144931307712",
-  "joursAvantPublication": 3,
-  "salonErreurs": ""
+  "joursAvantPublication": 30
 }

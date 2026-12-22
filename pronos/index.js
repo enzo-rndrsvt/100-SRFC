@@ -27,8 +27,8 @@ const bouton = (m, ferme) =>
   );
 
 async function salon(client) {
-  if (!config.salonPronos) throw new Error('Renseigne "salonPronos" dans config.json');
-  return client.channels.fetch(config.salonPronos);
+  if (!process.env.SALON_PRONOS_ID) throw new Error('Renseigne SALON_PRONOS_ID dans le .env');
+  return client.channels.fetch(process.env.SALON_PRONOS_ID);
 }
 
 const embedProno = (m) => {
@@ -45,7 +45,7 @@ const embedProno = (m) => {
 };
 
 async function publier(client, m) {
-  const role = config.rolePronos;
+  const role = process.env.ROLE_PRONOS_ID;
   const message = await (await salon(client)).send({
     content: role ? `<@&${role}>` : undefined,
     embeds: [embedProno(m)],

@@ -76,12 +76,15 @@ Pour que la mention fonctionne, le rôle des pronos doit être mentionnable : Pa
 
 ## Configuration
 
-**`.env`** (secrets, jamais dans le dépôt)
+**`.env`** (secrets et ids du serveur, jamais dans le dépôt)
 
 | Variable | Contenu |
 |---|---|
 | `TOKEN` | Token du bot |
 | `GUILD_ID` | Id du serveur où les commandes sont enregistrées |
+| `SALON_PRONOS_ID` | Id du salon des pronos et des récaps (obligatoire) |
+| `ROLE_PRONOS_ID` | Id du rôle mentionné à chaque prono (vide : pas de mention) |
+| `SALON_ERREURS_ID` | Id du salon où le bot envoie ses erreurs (vide : console seulement) |
 | `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD`, `DB_NAME` | Connexion MySQL |
 
 **`config.json`**
@@ -89,10 +92,7 @@ Pour que la mention fonctionne, le rôle des pronos doit être mentionnable : Pa
 | Clé | Contenu |
 |---|---|
 | `points` | Barème : `scoreExact`, `bonEcart`, `bonResultat` |
-| `salonPronos` | Id du salon des pronos et des récaps (obligatoire) |
-| `rolePronos` | Id du rôle mentionné à chaque prono (vide : pas de mention) |
 | `joursAvantPublication` | Nombre de jours avant le match où le prono est posté. Sans cette clé : dès que l'heure est connue |
-| `salonErreurs` | Id du salon où le bot envoie ses erreurs (vide : console seulement) |
 
 Les points sont recalculés à chaque affichage : changer le barème change tout le classement de la saison. Après une modification, redémarrer le bot.
 
