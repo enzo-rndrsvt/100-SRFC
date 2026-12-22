@@ -1,4 +1,4 @@
-const { SlashCommandBuilder, EmbedBuilder, MessageFlags } = require('discord.js');
+const { SlashCommandBuilder, EmbedBuilder } = require('discord.js');
 const { getMatchs, COMPETITIONS } = require('../../lib/espn');
 const { saisonDe } = require('../../pronos/regles');
 
@@ -75,7 +75,7 @@ function carteForme(joues, suivants, logo) {
 module.exports = {
   data: new SlashCommandBuilder().setName('matchs').setDescription('Derniers résultats et prochains matchs du SRFC'),
   async execute(interaction) {
-    await interaction.deferReply({ flags: MessageFlags.Ephemeral }); // l'appel à ESPN peut dépasser les 3 s que Discord laisse pour répondre
+    await interaction.deferReply(); // l'appel à ESPN peut dépasser les 3 s que Discord laisse pour répondre
     const { logo, joues, aVenir } = await getMatchs();
     const [prochain, ...suivants] = aVenir;
     const cartes = [carteForme(joues, suivants.slice(0, 5), logo)];
