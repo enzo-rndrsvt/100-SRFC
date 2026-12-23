@@ -1,0 +1,2102 @@
+[
+  {
+    "question": "Le 10 mars 1901, quel type de club est fondé à Rennes ?",
+    "reponses": ["Un club omnisports", "Un club uniquement de football", "Un club de rugby", "Un club universitaire de tennis"],
+    "correcte": 0
+  },
+  {
+    "question": "À quelle date le Stade Rennais fusionne-t-il avec le FC Rennais ?",
+    "reponses": ["10 mars 1901", "4 mai 1904", "15 septembre 1912", "1er juillet 1932"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel terrain le club quitte-t-il en septembre 1912 ?",
+    "reponses": ["Le Roazhon Park", "Le stade de la Route de Lorient", "La Mabilais", "Le stade du Thabor"],
+    "correcte": 2
+  },
+  {
+    "question": "En quelle année Isidore Odorico devient-il dirigeant du SRUC ?",
+    "reponses": ["1921", "1925", "1929", "1932"],
+    "correcte": 1
+  },
+  {
+    "question": "En quelle année la première équipe professionnelle du Stade Rennais est-elle créée ?",
+    "reponses": ["1925", "1928", "1932", "1935"],
+    "correcte": 2
+  },
+  {
+    "question": "Lors de quelle saison Henri Guérin permet-il au club de retrouver la première division ?",
+    "reponses": ["1953-1954", "1955-1956", "1957-1958", "1959-1960"],
+    "correcte": 1
+  },
+  {
+    "question": "Qui entraîne le Stade Rennais lors des victoires en Coupe de France de 1965 et 1971 ?",
+    "reponses": ["Henri Guérin", "Jean Prouff", "Michel Le Milinaire", "Paul Le Guen"],
+    "correcte": 1
+  },
+  {
+    "question": "Qui inscrit le premier but européen de l'histoire du club en 1971 ?",
+    "reponses": ["Raymond Keruzoré", "Jean Grumellon", "Philippe Redon", "Patrick Delamontagne"],
+    "correcte": 2
+  },
+  {
+    "question": "En quelle année la famille Pinault devient-elle propriétaire du Stade Rennais ?",
+    "reponses": ["1994", "1996", "1998", "2000"],
+    "correcte": 2
+  },
+  {
+    "question": "À quelle date le Stade Rennais est-il fondé ?",
+    "reponses": ["10 mars 1901", "24 mars 1901", "4 mai 1904", "15 septembre 1912"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel était le nom du club à sa création ?",
+    "reponses": ["FC Rennais", "Stade Rennais", "Stade Rennais UC", "Rennes Olympique"],
+    "correcte": 1
+  },
+  {
+    "question": "Quelles étaient les premières couleurs du Stade Rennais ?",
+    "reponses": ["Rouge et noir", "Vert et blanc", "Bleu ciel et bleu marine", "Jaune et noir"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel club le Stade Rennais affronte-t-il lors de son premier match officiel ?",
+    "reponses": ["FC Nantes", "FC Rennais", "US Servannaise", "Stade Brestois"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel est le résultat du premier match officiel du Stade Rennais en 1901 ?",
+    "reponses": ["Défaite 2-0", "Défaite 4-1", "Défaite 6-0", "Match nul 0-0"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel nom le club adopte-t-il après sa fusion de 1904 ?",
+    "reponses": ["Stade Rennais Université Club", "Rennes Football Club", "Union Sportive Rennaise", "Stade Breton"],
+    "correcte": 0
+  },
+  {
+    "question": "En quelle année le Stade Rennais quitte-t-il le terrain de la Mabilais ?",
+    "reponses": ["1904", "1908", "1912", "1925"],
+    "correcte": 2
+  },
+  {
+    "question": "Vers quel stade le club déménage-t-il en septembre 1912 ?",
+    "reponses": ["Le stade du Thabor", "Le stade de la Route de Lorient", "Le stade de la Mabilais", "Le stade de la Piverdière"],
+    "correcte": 1
+  },
+  {
+    "question": "En quelle année Isidore Odorico devient-il président adjoint ?",
+    "reponses": ["1925", "1926", "1928", "1932"],
+    "correcte": 1
+  },
+  {
+    "question": "Combien de Coupes de France le Stade Rennais a-t-il remportées jusqu'en 2019 ?",
+    "reponses": ["Deux", "Trois", "Quatre", "Cinq"],
+    "correcte": 1
+  },
+  {
+    "question": "En quelles années le Stade Rennais remporte-t-il la Coupe de France ?",
+    "reponses": ["1965, 1971 et 2019", "1964, 1970 et 2018", "1965, 1972 et 2020", "1966, 1971 et 2019"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club le Stade Rennais bat-il en finale de la Coupe de France 2019 ?",
+    "reponses": ["Olympique de Marseille", "Paris Saint-Germain", "AS Saint-Étienne", "FC Nantes"],
+    "correcte": 1
+  },
+  {
+    "question": "Où se déroule la finale de la Coupe de France 2019 ?",
+    "reponses": ["Roazhon Park", "Stade Vélodrome", "Stade de France", "Parc des Princes"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel est le score de la première finale de Coupe de France 1965, avant qu'elle soit rejouée ?",
+    "reponses": ["1-1", "2-2", "3-2", "0-0"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel entraîneur est désigné entraîneur du siècle du Stade Rennais lors du centenaire en 2001 ?",
+    "reponses": ["Henri Guérin", "Jean Prouff", "Raymond Keruzoré", "Guy David"],
+    "correcte": 1
+  },
+  {
+    "question": "En quelle année le Stade Rennais devient-il officiellement le Stade Rennais F.C. ?",
+    "reponses": ["1965", "1971", "1972", "1998"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel titre le Stade Rennais remporte-t-il en 1956 ?",
+    "reponses": ["Champion de France de première division", "Champion de France de deuxième division", "Coupe de France", "Coupe de la Ligue"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel entraîneur dirige le Stade Rennais lors du titre de deuxième division en 1956 ?",
+    "reponses": ["Jean Prouff", "Henri Guérin", "Jean Vincent", "Isidore Odorico"],
+    "correcte": 1
+  },
+  {
+    "question": "En quelle année le Stade Rennais remporte-t-il une deuxième fois le championnat de deuxième division ?",
+    "reponses": ["1978", "1980", "1983", "1986"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel entraîneur dirige le club lors du titre de deuxième division en 1983 ?",
+    "reponses": ["Jean Vincent", "Jean Prouff", "Henri Guérin", "Raymond Keruzoré"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel joueur détient le record de matchs joués toutes compétitions confondues avec le Stade Rennais selon Rouge Mémoire ?",
+    "reponses": ["Romain Danzé", "Yves Boutet", "Jean Grumellon", "Pierrick Hiard"],
+    "correcte": 1
+  },
+  {
+    "question": "Combien de matchs Yves Boutet a-t-il disputés avec le Stade Rennais toutes compétitions confondues ?",
+    "reponses": ["323", "350", "394", "412"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel gardien détient le record de matchs joués avec le Stade Rennais ?",
+    "reponses": ["Georges Lamia", "Marcel Aubour", "Pierrick Hiard", "Louis Pinat"],
+    "correcte": 2
+  },
+  {
+    "question": "Combien de matchs Pierrick Hiard a-t-il disputés avec le Stade Rennais ?",
+    "reponses": ["250", "294", "323", "350"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel joueur détient le record de matchs du Stade Rennais en première division ?",
+    "reponses": ["Yves Boutet", "Romain Danzé", "Jean Grumellon", "André Ascencio"],
+    "correcte": 1
+  },
+  {
+    "question": "Combien de matchs Romain Danzé a-t-il disputés en première division avec Rennes ?",
+    "reponses": ["250", "294", "323", "394"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel joueur est le meilleur buteur de l'histoire du Stade Rennais toutes compétitions confondues selon Rouge Mémoire ?",
+    "reponses": ["Daniel Rodighiero", "Jean Grumellon", "Sylvain Wiltord", "José Caeiro"],
+    "correcte": 1
+  },
+  {
+    "question": "Combien de buts Jean Grumellon a-t-il inscrits avec le Stade Rennais toutes compétitions confondues ?",
+    "reponses": ["107", "128", "145", "154"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel joueur est le meilleur buteur rennais en première division ?",
+    "reponses": ["Jean Grumellon", "Daniel Rodighiero", "José Caeiro", "Giovanni Pellegrini"],
+    "correcte": 0
+  },
+  {
+    "question": "Combien de buts Jean Grumellon a-t-il inscrits en première division avec Rennes ?",
+    "reponses": ["72", "89", "107", "154"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel joueur détient le record de buts rennais en Coupe de France ?",
+    "reponses": ["Jean Grumellon", "Daniel Rodighiero", "Philippe Redon", "Hervé Guermeur"],
+    "correcte": 1
+  },
+  {
+    "question": "Combien de buts Daniel Rodighiero a-t-il inscrits en Coupe de France avec Rennes ?",
+    "reponses": ["18", "22", "26", "30"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel joueur détient le record de buts rennais en Coupe de la Ligue ?",
+    "reponses": ["Sylvain Wiltord", "Jimmy Briand", "Alexander Frei", "Ousmane Dembélé"],
+    "correcte": 0
+  },
+  {
+    "question": "Combien de buts Sylvain Wiltord a-t-il inscrits en Coupe de la Ligue avec Rennes ?",
+    "reponses": ["4", "5", "6", "8"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel joueur est devenu le plus jeune joueur à évoluer avec l'équipe première du Stade Rennais selon Rouge Mémoire ?",
+    "reponses": ["Eduardo Camavinga", "Mathys Tel", "Désiré Doué", "Ousmane Dembélé"],
+    "correcte": 1
+  },
+  {
+    "question": "Quels sont les quatre étudiants à l'origine de la création du Stade Rennais en 1901 ?",
+    "reponses": ["Peter, Ghis, Jamin et Duchesne", "Odorico, Prouff, Guérin et Houget", "Loncle, Ascensio, Boutet et Grumellon", "Redon, Rodighiero, Hiard et Danzé"],
+    "correcte": 0
+  },
+  {
+    "question": "Quelle discipline sportive faisait partie des activités du Stade Rennais à ses débuts, en plus du football ?",
+    "reponses": ["Le cyclisme", "L'athlétisme", "Le handball", "Le volley-ball"],
+    "correcte": 1
+  },
+  {
+    "question": "En quelle année Isidore Odorico quitte-t-il la présidence du Stade Rennais UC ?",
+    "reponses": ["1932", "1935", "1938", "1945"],
+    "correcte": 2
+  },
+  {
+    "question": "Dans quelle ville est né Jean Prouff ?",
+    "reponses": ["Rennes", "Peillac", "Lorient", "Vannes"],
+    "correcte": 1
+  },
+  {
+    "question": "En quelle année Jean Prouff est-il né ?",
+    "reponses": ["1915", "1917", "1919", "1921"],
+    "correcte": 2
+  },
+  {
+    "question": "Combien de sélections Jean Prouff a-t-il obtenues en équipe de France ?",
+    "reponses": ["9", "12", "17", "21"],
+    "correcte": 2
+  },
+  {
+    "question": "Avec quel club Jean Prouff devient-il champion de France en 1949 ?",
+    "reponses": ["Le Stade de Reims", "Le Stade Rennais", "L'Olympique de Marseille", "Le FC Sochaux"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel poste Jean Prouff occupait-il principalement sur le terrain ?",
+    "reponses": ["Gardien", "Défenseur central", "Milieu de terrain", "Avant-centre"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel adversaire le Stade Rennais affronte-t-il en Coupe des Coupes en 1971 ?",
+    "reponses": ["Arsenal", "Glasgow Rangers", "Celtic Glasgow", "Liverpool"],
+    "correcte": 1
+  },
+  {
+    "question": "Dans quelle compétition européenne le Stade Rennais affronte-t-il les Glasgow Rangers en 1971 ?",
+    "reponses": ["Coupe UEFA", "Coupe des Coupes", "Coupe des clubs champions", "Coupe Intertoto"],
+    "correcte": 1
+  },
+  {
+    "question": "À quelle date le Stade Rennais reçoit-il les Glasgow Rangers en Coupe des Coupes ?",
+    "reponses": ["15 septembre 1971", "23 mai 1972", "27 avril 2019", "7 juin 1964"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel entraîneur dirige le Stade Rennais lors de sa première confrontation en première division contre Nantes ?",
+    "reponses": ["Jean Prouff", "Antoine Cuissard", "Henri Guérin", "Michel Le Milinaire"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel était le score du premier Stade Rennais-FC Nantes en première division, en 1964 ?",
+    "reponses": ["1-0", "2-1", "3-1", "3-2"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel joueur inscrit un doublé lors de la victoire 3-1 de Rennes contre Nantes en juin 1964 ?",
+    "reponses": ["Marcel Loncle", "Giovanni Pellegrini", "André Ascensio", "Daniel Rodighiero"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel joueur ouvre le score lors de la victoire 3-1 de Rennes contre Nantes en juin 1964 ?",
+    "reponses": ["Marcel Loncle", "Giovanni Pellegrini", "Jean Grumellon", "Raymond Keruzoré"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel entraîneur prend les commandes de l'équipe première rennaise en décembre 2018 ?",
+    "reponses": ["Bruno Genesio", "Julien Stéphan", "Sabri Lamouchi", "Christian Gourcuff"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel club Julien Stéphan et ses joueurs battent-ils 2-0 lors de son premier match comme entraîneur principal ?",
+    "reponses": ["Lyon", "Marseille", "Monaco", "Bordeaux"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel record de points le Stade Rennais établit-il en Ligue 1 lors de la saison 2022-2023 sous Bruno Genesio ?",
+    "reponses": ["62 points", "65 points", "68 points", "72 points"],
+    "correcte": 2
+  },
+  {
+    "question": "Combien de victoires le Stade Rennais obtient-il en Ligue 1 lors de la saison 2022-2023 ?",
+    "reponses": ["17", "19", "21", "23"],
+    "correcte": 2
+  },
+  {
+    "question": "Combien de buts le Stade Rennais inscrit-il en Ligue 1 lors de la saison 2021-2022 ?",
+    "reponses": ["72", "76", "82", "88"],
+    "correcte": 2
+  },
+  {
+    "question": "En quelle année le club adopte-t-il le rouge et le noir ?",
+    "reponses": ["1901", "1904", "1912", "1922"],
+    "correcte": 1
+  },
+  {
+    "question": "Avec quel club le Stade Rennais fusionne-t-il en 1904 ?",
+    "reponses": ["FC Rennais", "Stade Brestois", "US Saint-Malo", "AS Vitré"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel était le surnom d'Isidore Odorico ?",
+    "reponses": ["Dodor", "Le Renard", "Le Duc", "Le Magicien"],
+    "correcte": 0
+  },
+  {
+    "question": "En quelle année le Stade Rennais remporte-t-il sa première Coupe de France ?",
+    "reponses": ["1956", "1965", "1971", "1983"],
+    "correcte": 1
+  },
+  {
+    "question": "En quelle année le Stade Rennais remporte-t-il sa deuxième Coupe de France ?",
+    "reponses": ["1965", "1968", "1971", "1975"],
+    "correcte": 2
+  },
+  {
+    "question": "En quelle année le Stade Rennais remporte-t-il la Coupe des Alliés ?",
+    "reponses": ["1912", "1916", "1922", "1935"],
+    "correcte": 1
+  },
+  {
+    "question": "En quelle année le Stade Rennais est-il co-vainqueur de la Coupe Intertoto ?",
+    "reponses": ["2004", "2006", "2008", "2010"],
+    "correcte": 2
+  },
+  {
+    "question": "En quelle année le Stade Rennais atteint-il la finale de la Coupe de la Ligue ?",
+    "reponses": ["2009", "2011", "2013", "2015"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel est le meilleur classement du Stade Rennais en première division selon les records historiques consultés ?",
+    "reponses": ["Deuxième", "Troisième", "Quatrième", "Cinquième"],
+    "correcte": 1
+  },
+  {
+    "question": "En quelle année le Stade Rennais termine-t-il troisième de première division ?",
+    "reponses": ["2018", "2019", "2020", "2021"],
+    "correcte": 2
+  },
+  {
+    "question": "En quelle année le Stade Rennais réalise-t-il son meilleur total de points en première division à 20 clubs ?",
+    "reponses": ["2021", "2022", "2023", "2024"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel joueur rennais est associé à 376 matchs avec le club dans la présentation officielle consultée ?",
+    "reponses": ["Benjamin Bourigeaud", "Romain Danzé", "Sylvain Wiltord", "Mikaël Silvestre"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel numéro de maillot a été retiré en hommage à Romain Danzé ?",
+    "reponses": ["7", "19", "29", "35"],
+    "correcte": 2
+  },
+  {
+    "question": "Combien de matchs Sylvain Wiltord a-t-il disputés avec le Stade Rennais, sur ses deux passages ?",
+    "reponses": ["148", "158", "178", "198"],
+    "correcte": 2
+  },
+  {
+    "question": "Combien de buts Sylvain Wiltord a-t-il inscrits avec le Stade Rennais, sur ses deux passages ?",
+    "reponses": ["35", "40", "45", "50"],
+    "correcte": 2
+  },
+  {
+    "question": "Combien de buts Ousmane Dembélé a-t-il inscrits en 29 matchs avec le Stade Rennais ?",
+    "reponses": ["8", "10", "12", "15"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel joueur formé à Rennes est élu meilleur joueur de Ligue 1 en 2009 avec Bordeaux ?",
+    "reponses": ["Laurent Huard", "Sylvain Wiltord", "Yoann Gourcuff", "Olivier Monterrubio"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel ancien Rennais a remporté la Coupe du monde 2018 avec la France ?",
+    "reponses": ["Eduardo Camavinga", "Ousmane Dembélé", "Benjamin Bourigeaud", "Clément Grenier"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel gardien rennais était titulaire lors de la finale de Coupe de France 2019 ?",
+    "reponses": ["Benoît Costil", "Tomáš Koubek", "Édouard Mendy", "Steve Mandanda"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel joueur rennais a marqué le dernier tir au but de la finale de Coupe de France 2019 ?",
+    "reponses": ["Hatem Ben Arfa", "Benjamin Bourigeaud", "Ismaïla Sarr", "M'Baye Niang"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel entraîneur dirigeait Rennes lors de la victoire en Coupe de France 2019 ?",
+    "reponses": ["Christian Gourcuff", "Sabri Lamouchi", "Julien Stéphan", "Bruno Genesio"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel club a éliminé Rennes en huitième de finale de Ligue Europa en 2019 ?",
+    "reponses": ["Arsenal", "Chelsea", "Naples", "Valence"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club anglais Rennes a-t-il affronté en phase de groupes de Ligue Europa Conférence en 2021-2022 ?",
+    "reponses": ["Tottenham", "Leicester City", "West Ham", "Liverpool"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club anglais Rennes a-t-il affronté en phase de groupes de Ligue des champions en 2020-2021 ?",
+    "reponses": ["Manchester City", "Chelsea", "Liverpool", "Manchester United"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel joueur a marqué le premier but rennais en Ligue des champions en 2020 ?",
+    "reponses": ["Serhou Guirassy", "Flavien Tait", "Martin Terrier", "Benjamin Bourigeaud"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien entraîneur rennais a aussi été sélectionneur de l'équipe de France ?",
+    "reponses": ["Henri Guérin", "Bruno Genesio", "Sabri Lamouchi", "Rolland Courbis"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel entraîneur a dirigé Rennes lors de la saison 2006-2007 ?",
+    "reponses": ["Pierre Dréossi", "Guy Lacombe", "Frédéric Antonetti", "Paul Le Guen"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel entraîneur a succédé à Christian Gourcuff en novembre 2017 ?",
+    "reponses": ["Julien Stéphan", "Sabri Lamouchi", "Bruno Genesio", "Rolland Courbis"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel entraîneur a conduit Rennes en Ligue des champions pour la première fois ?",
+    "reponses": ["Julien Stéphan", "Bruno Genesio", "Christian Gourcuff", "Sabri Lamouchi"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel défenseur sénégalais est capitaine de Rennes en 2010-2011 ?",
+    "reponses": ["Yann M'Vila", "Kader Mangane", "John Mensah", "Stéphane Mbia"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel joueur a été formé au Stade Rennais avant de rejoindre le Real Madrid en 2021 ?",
+    "reponses": ["Mathys Tel", "Eduardo Camavinga", "Jérémy Doku", "Désiré Doué"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel ancien joueur rennais a remporté la Ligue des champions avec le FC Barcelone en 2015 ?",
+    "reponses": ["Ousmane Dembélé", "Sylvain Wiltord", "Ludovic Giuly", "Aucun de ces trois joueurs"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel ancien Rennais a joué à Chelsea puis à Arsenal ?",
+    "reponses": ["Petr Čech", "Mikaël Silvestre", "Yann M'Vila", "Romain Danzé"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club le Stade Rennais affronte-t-il en finale de Coupe de France 2009 ?",
+    "reponses": ["Guingamp", "Lille", "Bordeaux", "Monaco"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel joueur inscrit le but rennais en finale de Coupe de France 2009 ?",
+    "reponses": ["Bruno Cheyrou", "Moussa Sow", "Sylvain Marveaux", "Carlos Bocanegra"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel club Rennes élimine-t-il en demi-finale de Coupe de France 2019 ?",
+    "reponses": ["Lyon", "Lille", "Paris Saint-Germain", "Marseille"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel joueur rennais marque contre Lyon en demi-finale de Coupe de France 2019 ?",
+    "reponses": ["M'Baye Niang", "Benjamin Bourigeaud", "Hatem Ben Arfa", "Ismaïla Sarr"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel joueur rennais marque le troisième but du match aller contre Arsenal en 2019 ?",
+    "reponses": ["Ismaïla Sarr", "Benjamin Bourigeaud", "Hatem Ben Arfa", "Ramy Bensebaini"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel était le score du match aller Rennes-Arsenal en 2019 ?",
+    "reponses": ["1-0", "2-1", "3-1", "4-2"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel était le score du match retour Arsenal-Rennes en 2019 ?",
+    "reponses": ["2-0", "3-0", "3-1", "4-1"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel joueur rennais marque contre Chelsea en Ligue des champions en 2020 ?",
+    "reponses": ["Serhou Guirassy", "Benjamin Bourigeaud", "Martin Terrier", "Jérémy Doku"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel entraîneur dirige Rennes lors de la saison 2018-2019 ?",
+    "reponses": ["Sabri Lamouchi puis Julien Stéphan", "Bruno Genesio", "Christian Gourcuff", "Frédéric Antonetti"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel joueur rennais est formé au club et devient international français en 2020 ?",
+    "reponses": ["Eduardo Camavinga", "Romain Danzé", "Benjamin Bourigeaud", "Clément Grenier"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club recrute Ousmane Dembélé après sa saison rennaise 2015-2016 ?",
+    "reponses": ["Bayern Munich", "Borussia Dortmund", "Arsenal", "Juventus"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel club recrute Jérémy Doku en 2023 ?",
+    "reponses": ["Manchester City", "Liverpool", "Chelsea", "Arsenal"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club recrute Ismaïla Sarr en 2019 ?",
+    "reponses": ["Watford", "Everton", "Leicester", "West Ham"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club recrute Raphinha en 2020 après son passage à Rennes ?",
+    "reponses": ["Leeds United", "Tottenham", "Newcastle", "Aston Villa"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien président du club a donné son nom à l'école du centre de formation rennais ?",
+    "reponses": ["Isidore Odorico", "Jean Prouff", "Henri Guérin", "Raymond Keruzoré"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel est le nom du centre d'entraînement du Stade Rennais ?",
+    "reponses": ["La Piverdière", "Clairefontaine", "Le Roudourou", "Kerlaurent"],
+    "correcte": 0
+  },
+  {
+    "question": "Dans quelle ville se trouve le Roazhon Park ?",
+    "reponses": ["Lorient", "Rennes", "Vitré", "Saint-Malo"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel était le nom du stade rennais avant Roazhon Park ?",
+    "reponses": ["Stade de la route de Lorient", "Stade de la Piverdière", "Stade du Moustoir", "Stade des Alouettes"],
+    "correcte": 0
+  },
+  {
+    "question": "En quelle année le stade prend-il le nom de Roazhon Park ?",
+    "reponses": ["2012", "2013", "2015", "2018"],
+    "correcte": 2
+  },
+  {
+    "question": "Que signifie Roazhon en breton ?",
+    "reponses": ["Bretagne", "Rennes", "Rouge", "Stade"],
+    "correcte": 1
+  },
+  {
+    "question": "Quelles sont les couleurs historiques du Stade Rennais ?",
+    "reponses": ["Rouge et noir", "Bleu et blanc", "Vert et blanc", "Jaune et noir"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel symbole apparaît sur le blason de la ville de Rennes ?",
+    "reponses": ["Des mouchetures d'hermine", "Un dragon", "Un aigle", "Un cheval"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel est le surnom des joueurs du Stade Rennais ?",
+    "reponses": ["Les Rouge et Noir", "Les Merlus", "Les Canaris", "Les Pirates"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel groupe de supporters rennais se constitue en association en 1991 ?",
+    "reponses": ["Roazhon Celtic Kop", "Brigade Loire", "Ultras Brest", "Magic Fans"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel est le nom du groupe de supporters rennais créé en 1962 ?",
+    "reponses": ["Allez Rennes", "Roazhon Celtic Kop", "Red Tigers", "Ultras Marseille"],
+    "correcte": 0
+  },
+  {
+    "question": "Quelle ville est la capitale de la Bretagne ?",
+    "reponses": ["Brest", "Rennes", "Lorient", "Quimper"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel fleuve traverse Rennes ?",
+    "reponses": ["La Vilaine", "La Loire", "La Seine", "Le Blavet"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club est le rival historique du Stade Rennais dans le derby breton ?",
+    "reponses": ["FC Nantes", "PSG", "Lille", "Lens"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club breton joue au stade du Moustoir ?",
+    "reponses": ["FC Lorient", "EA Guingamp", "Stade Brestois", "FC Nantes"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club breton joue au stade Francis-Le Blé ?",
+    "reponses": ["Stade Brestois", "FC Lorient", "EA Guingamp", "Stade Rennais"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club breton joue au stade du Roudourou ?",
+    "reponses": ["EA Guingamp", "FC Lorient", "Stade Brestois", "US Concarneau"],
+    "correcte": 0
+  },
+  {
+    "question": "Qui devient président du Stade Rennais en novembre 2017 ?",
+    "reponses": ["Olivier Létang", "Romain Danzé", "Sylvain Wiltord", "Yoann Gourcuff"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel homme d'affaires est propriétaire du Stade Rennais depuis 1998 ?",
+    "reponses": ["François Pinault", "Bernard Arnault", "Vincent Bolloré", "Michel-Édouard Leclerc"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien Rennais a remporté le Ballon d'Or 2025 ?",
+    "reponses": ["Ousmane Dembélé", "Raphinha", "Désiré Doué", "Eduardo Camavinga"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien joueur rennais a été international français et a joué à Arsenal ?",
+    "reponses": ["Sylvain Wiltord", "Romain Danzé", "Benjamin Bourigeaud", "M'Baye Niang"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien gardien rennais a remporté la Ligue des champions 2012 avec Chelsea ?",
+    "reponses": ["Petr Čech", "Édouard Mendy", "Benoît Costil", "Tomáš Koubek"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel gardien a remporté la Ligue des champions 2021 avec Chelsea après son passage à Rennes ?",
+    "reponses": ["Édouard Mendy", "Petr Čech", "Benoît Costil", "Steve Mandanda"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel joueur rennais a rejoint le Bayern Munich en 2022 après avoir été formé à Rennes ?",
+    "reponses": ["Mathys Tel", "Ousmane Dembélé", "Ismaïla Sarr", "Jérémy Doku"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel joueur a été transféré de Rennes à Tottenham en 2023 ?",
+    "reponses": ["Désiré Doué", "Jérémy Doku", "Kamaldeen Sulemana", "Aucun de ces joueurs"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel joueur rennais a rejoint Strasbourg en 2024 ?",
+    "reponses": ["Mahamadou Nagida", "Arnaud Kalimuendo", "Benjamin Bourigeaud", "Guéla Doué"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel joueur rennais a rejoint le Bayer Leverkusen en 2024 ?",
+    "reponses": ["Martin Terrier", "Benjamin Bourigeaud", "Ludovic Blas", "Amine Gouiri"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel joueur rennais a rejoint Al-Duhail en 2024 ?",
+    "reponses": ["Benjamin Bourigeaud", "Martin Terrier", "Arnaud Kalimuendo", "Désiré Doué"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel joueur rennais a rejoint le Paris Saint-Germain en 2024 ?",
+    "reponses": ["Désiré Doué", "Martin Terrier", "Benjamin Bourigeaud", "Amine Gouiri"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien joueur rennais a remporté la Coupe du monde 1998 avec la France ?",
+    "reponses": ["Stéphane Guivarc'h", "Yoann Gourcuff", "Moussa Sow", "Jérémy Doku"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien joueur rennais a remporté l'Euro 2000 avec la France ?",
+    "reponses": ["Sylvain Wiltord", "Ousmane Dembélé", "Eduardo Camavinga", "Raphinha"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien Rennais égalise dans les dernières secondes de la finale de l'Euro 2000 ?",
+    "reponses": ["Sylvain Wiltord", "David Trezeguet", "Zinedine Zidane", "Thierry Henry"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien joueur rennais a remporté la Coupe des Confédérations 2001 avec la France ?",
+    "reponses": ["Sylvain Wiltord", "Yoann Gourcuff", "Ousmane Dembélé", "Eduardo Camavinga"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel joueur a été élu meilleur joueur de Ligue 1 en 2020-2021 ?",
+    "reponses": ["Kylian Mbappé", "Benjamin Bourigeaud", "Martin Terrier", "Eduardo Camavinga"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel joueur rennais a été élu meilleur espoir de Ligue 1 en 2016 ?",
+    "reponses": ["Ousmane Dembélé", "Jérémy Doku", "Martin Terrier", "Lovro Majer"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien joueur rennais est devenu international sénégalais ?",
+    "reponses": ["M'Baye Niang", "Yoann Gourcuff", "Sylvain Wiltord", "Romain Danzé"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien Rennais a joué pour le Maroc ?",
+    "reponses": ["Youssouf Hadji", "Yoann Gourcuff", "Sylvain Wiltord", "Abou Diaby"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien joueur rennais a joué pour l'Algérie ?",
+    "reponses": ["Ramy Bensebaini", "Ousmane Dembélé", "Jérémy Doku", "Benjamin Bourigeaud"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel joueur rennais a joué pour la Côte d'Ivoire ?",
+    "reponses": ["Seko Fofana", "Eduardo Camavinga", "Ousmane Dembélé", "Raphinha"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien joueur rennais est international belge ?",
+    "reponses": ["Jérémy Doku", "Raphinha", "Ismaïla Sarr", "M'Baye Niang"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien joueur rennais est international brésilien ?",
+    "reponses": ["Raphinha", "Jérémy Doku", "Ousmane Dembélé", "Sylvain Wiltord"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel joueur rennais est international camerounais ?",
+    "reponses": ["Georges Mandjeck", "Benjamin Bourigeaud", "Romain Danzé", "Yoann Gourcuff"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien joueur rennais est international norvégien ?",
+    "reponses": ["Birger Meling", "Martin Ødegaard", "Erling Haaland", "Alexander Sørloth"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien Rennais est international polonais ?",
+    "reponses": ["Kamil Grosicki", "Raphinha", "Jérémy Doku", "Ismaïla Sarr"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien joueur rennais est international tchèque ?",
+    "reponses": ["Tomáš Koubek", "Pavel Nedvěd", "Milan Baroš", "Jan Koller"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel joueur rennais est international malien ?",
+    "reponses": ["Hamari Traoré", "M'Baye Niang", "Raphinha", "Jérémy Doku"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien joueur rennais est international ghanéen ?",
+    "reponses": ["John Mensah", "Sylvain Wiltord", "Yoann Gourcuff", "Romain Danzé"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien joueur rennais est international suédois ?",
+    "reponses": ["Jakob Johansson", "Raphinha", "Ousmane Dembélé", "M'Baye Niang"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel joueur rennais a été capitaine du club avant Benjamin Bourigeaud ?",
+    "reponses": ["Hamari Traoré", "Romain Danzé", "Sylvain Armand", "M'Baye Niang"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel joueur rennais a été formé au club et a joué au poste de défenseur ?",
+    "reponses": ["Romain Danzé", "Ousmane Dembélé", "Sylvain Wiltord", "Yoann Gourcuff"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien joueur rennais était milieu offensif ?",
+    "reponses": ["Yoann Gourcuff", "Petr Čech", "Édouard Mendy", "John Mensah"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel attaquant rennais termine meilleur buteur de Division 1 en 1997 ?",
+    "reponses": ["Stéphane Guivarc'h", "Sylvain Wiltord", "Marco Grassi", "Pierre-Yves André"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien joueur rennais a rejoint le FC Barcelone en 2017 ?",
+    "reponses": ["Ousmane Dembélé", "Raphinha", "Jérémy Doku", "Eduardo Camavinga"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien joueur rennais a rejoint le FC Barcelone après avoir joué à Leeds ?",
+    "reponses": ["Raphinha", "Ousmane Dembélé", "Yoann Gourcuff", "Sylvain Wiltord"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel entraîneur a dirigé Rennes lors de la saison 2021-2022 ?",
+    "reponses": ["Bruno Genesio", "Julien Stéphan", "Sabri Lamouchi", "Christian Gourcuff"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel entraîneur a dirigé Rennes lors de la saison 2014-2015 ?",
+    "reponses": ["Philippe Montanier", "Frédéric Antonetti", "Christian Gourcuff", "Julien Stéphan"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel entraîneur a dirigé Rennes lors de la saison 2009-2010 ?",
+    "reponses": ["Frédéric Antonetti", "Guy Lacombe", "Sabri Lamouchi", "Bruno Genesio"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel entraîneur remplace Pierre Dréossi à Rennes en décembre 2007 ?",
+    "reponses": ["Guy Lacombe", "Frédéric Antonetti", "Christian Gourcuff", "Philippe Montanier"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel entraîneur a dirigé Rennes lors de la saison 2016-2017 ?",
+    "reponses": ["Christian Gourcuff", "Sabri Lamouchi", "Julien Stéphan", "Bruno Genesio"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel entraîneur a dirigé Rennes lors de la saison 2012-2013 ?",
+    "reponses": ["Frédéric Antonetti", "Philippe Montanier", "Guy Lacombe", "Christian Gourcuff"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel entraîneur a dirigé Rennes lors de la saison 2010-2011 ?",
+    "reponses": ["Frédéric Antonetti", "Guy Lacombe", "Sabri Lamouchi", "Julien Stéphan"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel joueur rennais a été capitaine lors de la victoire en Coupe de France 2019 ?",
+    "reponses": ["Benjamin André", "Benjamin Bourigeaud", "Romain Danzé", "Hamari Traoré"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel joueur rennais égalise à 2-2 en finale de Coupe de France 2019 ?",
+    "reponses": ["Mexer", "M'Baye Niang", "Benjamin Bourigeaud", "Hatem Ben Arfa"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel était le score de la finale de Coupe de France 2019 après prolongation ?",
+    "reponses": ["2-2", "1-1", "3-2", "2-1"],
+    "correcte": 0
+  },
+  {
+    "question": "Quelle équipe remporte la séance de tirs au but de la finale de Coupe de France 2019 ?",
+    "reponses": ["Rennes", "PSG", "Match nul", "Aucune"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club Rennes bat-il en finale de Coupe de France 1965 ?",
+    "reponses": ["UA Sedan-Torcy", "Saint-Étienne", "Nantes", "Lyon"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club Rennes bat-il en finale de Coupe de France 1971 ?",
+    "reponses": ["Lyon", "Monaco", "Marseille", "Bordeaux"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel joueur rennais marque le but de la finale de Coupe de France 1971 ?",
+    "reponses": ["André Guy", "Jean Prouff", "Raymond Keruzoré", "Laurent Pokou"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel était le score de la finale de Coupe de France 1971 ?",
+    "reponses": ["1-0", "2-0", "3-1", "2-1"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel était le score de la finale rejouée de Coupe de France 1965 ?",
+    "reponses": ["3-1", "2-0", "1-0", "4-2"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel était le score de la finale de Coupe de France 2009 ?",
+    "reponses": ["2-1", "1-0", "3-0", "2-0"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel joueur guingampais marque le but égalisateur en finale de Coupe de France 2009 ?",
+    "reponses": ["Eduardo", "Jérôme Leroy", "Fabrice Colleau", "Wilson Oruma"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel Parisien marque contre son camp en finale de Coupe de France 2019 ?",
+    "reponses": ["Presnel Kimpembe", "Marquinhos", "Dani Alves", "Thilo Kehrer"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel Parisien manque son tir au but en finale de Coupe de France 2019 ?",
+    "reponses": ["Christopher Nkunku", "Leandro Paredes", "Juan Bernat", "Neymar"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club Rennes élimine-t-il en quart de finale de Coupe de France 2019 ?",
+    "reponses": ["Orléans", "Lille", "Lyon", "Caen"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club Rennes élimine-t-il en huitième de finale de Coupe de France 2019 ?",
+    "reponses": ["Lille", "Orléans", "Lyon", "PSG"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club espagnol Rennes affronte-t-il en phase de groupes de Ligue des champions en 2020 ?",
+    "reponses": ["Séville", "Real Madrid", "FC Barcelone", "Valence"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club russe Rennes affronte-t-il en phase de groupes de Ligue des champions en 2020 ?",
+    "reponses": ["Krasnodar", "Zénith", "CSKA Moscou", "Spartak Moscou"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club Rennes affronte-t-il lors de son premier match de Ligue des champions ?",
+    "reponses": ["Krasnodar", "Chelsea", "Séville", "Real Madrid"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel est le surnom du Roazhon Park ?",
+    "reponses": ["Le Roazhon", "Le Chaudron", "La Beaujoire", "Le Vélodrome"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club dispute au Stade Rennais la domination du football breton avant 1914 ?",
+    "reponses": ["L'US servannaise", "Le FC Nantes", "Le FC Lorient", "L'En Avant Guingamp"],
+    "correcte": 0
+  },
+  {
+    "question": "De quel pays venait Arthur Griffith, le premier entraîneur du club ?",
+    "reponses": ["Écosse", "Pays de Galles", "Irlande", "Angleterre"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel club le Stade Rennais bat-il en finale de la Coupe des Alliés 1916 ?",
+    "reponses": ["Le Red Star", "Le Racing Club de France", "Le Club sportif des Terreaux", "L'Olympique de Paris"],
+    "correcte": 2
+  },
+  {
+    "question": "En quelle année le Stade Rennais dispute-t-il sa première finale de Coupe de France ?",
+    "reponses": ["1917", "1929", "1935", "1922"],
+    "correcte": 3
+  },
+  {
+    "question": "Contre quel club le Stade Rennais perd-il la finale de la Coupe de France 1922 ?",
+    "reponses": ["Le Red Star", "L'Olympique de Marseille", "L'Olympique de Paris", "Le FC Sète"],
+    "correcte": 0
+  },
+  {
+    "question": "Contre quel club le Stade Rennais perd-il la finale de la Coupe de France 1935 ?",
+    "reponses": ["Le Red Star", "L'Olympique de Marseille", "Le FC Sochaux", "Le Racing Club de Paris"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel était le score de la finale de Coupe de France perdue en 1935 ?",
+    "reponses": ["1-0", "2-0", "3-0", "4-1"],
+    "correcte": 2
+  },
+  {
+    "question": "Combien de finales de Coupe de France le Stade Rennais a-t-il disputées jusqu'en 2019 ?",
+    "reponses": ["5", "6", "9", "7"],
+    "correcte": 3
+  },
+  {
+    "question": "Pendant combien de saisons le Stade Rennais quitte-t-il la fédération à partir de 1929 ?",
+    "reponses": ["Trois", "Une", "Cinq", "Dix"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel était le métier d'Isidore Odorico, à côté du football ?",
+    "reponses": ["Architecte", "Mosaïste", "Avocat", "Médecin"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel Rennais est meilleur buteur du premier championnat de France professionnel, en 1933 ?",
+    "reponses": ["Walter Vollweiler", "Josef Mayboeck", "Walter Kaiser", "André Chauvel"],
+    "correcte": 2
+  },
+  {
+    "question": "De quelle nationalité était Walter Kaiser, buteur rennais des années 1930 ?",
+    "reponses": ["Autrichienne", "Hongroise", "Suisse", "Allemande"],
+    "correcte": 3
+  },
+  {
+    "question": "En quelle année le Stade Rennais descend-il pour la première fois en deuxième division ?",
+    "reponses": ["1937", "1934", "1946", "1953"],
+    "correcte": 0
+  },
+  {
+    "question": "Qu'est-ce qui sauve le statut professionnel du club à la fin des années 1930 ?",
+    "reponses": ["La vente du stade", "Une souscription publique", "Une fusion avec Nantes", "Le rachat par un industriel parisien"],
+    "correcte": 1
+  },
+  {
+    "question": "Qui entraîne le Stade Rennais de 1945 à 1952 ?",
+    "reponses": ["Jean Batmale", "Jean Prouff", "François Pleyer", "Henri Guérin"],
+    "correcte": 2
+  },
+  {
+    "question": "À quelle place le Stade Rennais termine-t-il en première division en 1949 ?",
+    "reponses": ["2e", "7e", "10e", "4e"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel Espagnol devient entraîneur-joueur du Stade Rennais en 1952 ?",
+    "reponses": ["Salvador Artigas", "José Caeiro", "Justo Nuevo", "Helenio Herrera"],
+    "correcte": 0
+  },
+  {
+    "question": "Combien d'années Louis Girard est-il resté président du Stade Rennais ?",
+    "reponses": ["4 ans", "15 ans", "8 ans", "22 ans"],
+    "correcte": 1
+  },
+  {
+    "question": "Qui préside le Stade Rennais lors de la victoire en Coupe de France 1965 ?",
+    "reponses": ["Jean Rohou", "Félix Florio", "Louis Girard", "Joseph Dault"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel maire de Carhaix préside le Stade Rennais lors de la Coupe de France 1971 ?",
+    "reponses": ["Louis Girard", "Bernard Lemoux", "Alfred Houget", "Jean Rohou"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel Rennais marque un doublé lors de la finale rejouée de la Coupe de France 1965 ?",
+    "reponses": ["Daniel Rodighiero", "Marcel Loncle", "André Ascencio", "Giovanni Pellegrini"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel Rennais ouvre la marque pour son équipe lors du premier match de la finale 1965 ?",
+    "reponses": ["Marcel Loncle", "André Ascencio", "Daniel Rodighiero", "Louis Cardiet"],
+    "correcte": 1
+  },
+  {
+    "question": "Dans quel stade le Stade Rennais remporte-t-il la Coupe de France 1965 ?",
+    "reponses": ["Le stade de Colombes", "Le Stade de France", "Le Parc des Princes", "Le stade Vélodrome"],
+    "correcte": 2
+  },
+  {
+    "question": "Dans quel stade le Stade Rennais remporte-t-il la Coupe de France 1971 ?",
+    "reponses": ["Le Parc des Princes", "Le Stade de France", "Le stade de Gerland", "Le stade de Colombes"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel club le Stade Rennais bat-il 3-0 en demi-finale de Coupe de France 1965 ?",
+    "reponses": ["Saint-Étienne", "Nantes", "Bordeaux", "Lens"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club le Stade Rennais élimine-t-il aux tirs au but en demi-finale de Coupe de France 1971 ?",
+    "reponses": ["Saint-Étienne", "L'Olympique de Marseille", "Nice", "Bordeaux"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel gardien rennais est décisif aux tirs au but en demi-finale de Coupe de France 1971 ?",
+    "reponses": ["Georges Lamia", "Pierrick Hiard", "Marcel Aubour", "Louis Pinat"],
+    "correcte": 2
+  },
+  {
+    "question": "Comment André Guy marque-t-il le but de la finale de Coupe de France 1971 ?",
+    "reponses": ["Sur coup franc", "D'une tête sur corner", "D'une frappe lointaine", "Sur penalty"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel trophée le Stade Rennais gagne-t-il en 1971, en plus de la Coupe de France ?",
+    "reponses": ["Le Challenge des champions", "La Coupe de la Ligue", "La Coupe Drago", "La Coupe Intertoto"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club élimine le Stade Rennais de sa première Coupe d'Europe, en 1965 ?",
+    "reponses": ["Les Glasgow Rangers", "Le Dukla Prague", "La Juventus", "Le Celtic Glasgow"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel Ballon d'or le Stade Rennais affronte-t-il en Coupe des Coupes en 1965 ?",
+    "reponses": ["Raymond Kopa", "Lev Yachine", "Josef Masopust", "Luis Suárez"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel club turc a pris le rouge et le noir en s'inspirant du maillot rennais de 1965 ?",
+    "reponses": ["Galatasaray", "Beşiktaş", "Trabzonspor", "Eskişehirspor"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel attaquant ivoirien rejoint le Stade Rennais fin 1973 ?",
+    "reponses": ["Laurent Pokou", "Didier Drogba", "Joël Tiéhi", "Youssouf Fofana"],
+    "correcte": 0
+  },
+  {
+    "question": "Dans quelle compétition Laurent Pokou a-t-il détenu le record de buts jusqu'en 2008 ?",
+    "reponses": ["La Coupe du monde", "La Coupe d'Afrique des nations", "La Coupe de France", "Les Jeux olympiques"],
+    "correcte": 1
+  },
+  {
+    "question": "Quelle légende du football encourage Laurent Pokou à devenir professionnel en Europe ?",
+    "reponses": ["Eusébio", "Raymond Kopa", "Pelé", "Just Fontaine"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel ancien Rennais est élu meilleur footballeur breton de l'histoire par France Football en 2014 ?",
+    "reponses": ["Yoann Gourcuff", "Stéphane Guivarc'h", "Jean Prouff", "Raymond Keruzoré"],
+    "correcte": 3
+  },
+  {
+    "question": "En quelle année le Stade Rennais, au bord de la faillite, échappe-t-il à la liquidation ?",
+    "reponses": ["1978", "1969", "1987", "1992"],
+    "correcte": 0
+  },
+  {
+    "question": "Qui marque le but qui sauve le Stade Rennais de la relégation lors du dernier match de 1998 ?",
+    "reponses": ["Shabani Nonda", "Kaba Diawara", "Stéphane Guivarc'h", "Sylvain Wiltord"],
+    "correcte": 1
+  },
+  {
+    "question": "Comment s'appelle la holding de François Pinault qui rachète le Stade Rennais ?",
+    "reponses": ["Kering", "Bolloré", "Artémis", "LVMH"],
+    "correcte": 2
+  },
+  {
+    "question": "À quelle place le Stade Rennais termine-t-il en première division en 1999 ?",
+    "reponses": ["3e", "8e", "12e", "5e"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel Rennais est désigné meilleur joueur étranger de Division 1 en 1999 ?",
+    "reponses": ["Shabani Nonda", "Marco Grassi", "Severino Lucas", "El-Hadji Diouf"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club italien le Stade Rennais affronte-t-il en finale de la Coupe Intertoto 1999 ?",
+    "reponses": ["L'AC Milan", "La Juventus", "La Lazio", "L'Udinese"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel futur international sénégalais marque pour Rennes en finale de Coupe Intertoto 1999 ?",
+    "reponses": ["Lamine Diatta", "Moussa Sow", "El-Hadji Diouf", "Makhtar N'Diaye"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel club anglais Rennes bat-il en demi-finale aller de la Coupe Intertoto 2001 ?",
+    "reponses": ["Newcastle", "Fulham", "West Ham", "Aston Villa"],
+    "correcte": 3
+  },
+  {
+    "question": "Quelle sélection nationale Rennes affronte-t-il pour le match de son centenaire, en 2001 ?",
+    "reponses": ["Le Sénégal", "Le Brésil", "Le Cameroun", "Le Maroc"],
+    "correcte": 0
+  },
+  {
+    "question": "De quelle nationalité est Vahid Halilhodžić, entraîneur de Rennes en 2002-2003 ?",
+    "reponses": ["Croate", "Bosnienne", "Serbe", "Roumaine"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel entraîneur roumain dirige le Stade Rennais de 2003 à 2006 ?",
+    "reponses": ["Mircea Lucescu", "Gheorghe Hagi", "László Bölöni", "Victor Pițurcă"],
+    "correcte": 2
+  },
+  {
+    "question": "Combien de victoires de suite le Stade Rennais enchaîne-t-il en Ligue 1 en 2005-2006 ?",
+    "reponses": ["5", "6", "11", "8"],
+    "correcte": 3
+  },
+  {
+    "question": "Combien de matchs de Ligue 1 de suite le Stade Rennais joue-t-il sans perdre en 2008-2009 ?",
+    "reponses": ["18", "10", "13", "25"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel Rennais marque un triplé lors de la victoire 4-1 à Lyon en 2005-2006 ?",
+    "reponses": ["Alexander Frei", "John Utaka", "Olivier Monterrubio", "Youssouf Hadji"],
+    "correcte": 1
+  },
+  {
+    "question": "En janvier 2006, depuis combien d'années Rennes n'avait-il plus gagné à Nantes ?",
+    "reponses": ["12 ans", "20 ans", "41 ans", "30 ans"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel Suisse termine meilleur buteur de Ligue 1 avec Rennes en 2005 ?",
+    "reponses": ["Marco Grassi", "Breel Embolo", "Gelson Fernandes", "Alexander Frei"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel Rennais est meilleur passeur de Ligue 1 trois saisons de suite, de 2004 à 2006 ?",
+    "reponses": ["Olivier Monterrubio", "Jérôme Leroy", "Étienne Didot", "Kim Källström"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel Rennais termine meilleur passeur de Ligue 1 en 2008 ?",
+    "reponses": ["Bruno Cheyrou", "Jérôme Leroy", "Mickaël Pagis", "Jimmy Briand"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel gardien rennais reçoit l'Étoile d'or du meilleur gardien de Ligue 1 en 2004 ?",
+    "reponses": ["Andreas Isaksson", "Bernard Lama", "Petr Čech", "Éric Durand"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel club bat le Stade Rennais en finale de la Coupe de la Ligue 2013 ?",
+    "reponses": ["Lyon", "Paris Saint-Germain", "Marseille", "Saint-Étienne"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel était le score de la finale de la Coupe de la Ligue 2013 perdue par Rennes ?",
+    "reponses": ["1-0", "2-0", "2-1", "3-1"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club bat le Stade Rennais en finale de la Coupe de France 2014 ?",
+    "reponses": ["Lyon", "Guingamp", "Monaco", "Paris Saint-Germain"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel était le score de la finale de Coupe de France 2014 perdue par Rennes ?",
+    "reponses": ["1-0", "2-1", "2-0", "3-1"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel ancien PDG de TF1 devient président du Stade Rennais en 2010 ?",
+    "reponses": ["Étienne Mougeotte", "Pierre Blayau", "Emmanuel Cueff", "Patrick Le Lay"],
+    "correcte": 3
+  },
+  {
+    "question": "Combien de fois René Ruello a-t-il occupé la présidence du Stade Rennais ?",
+    "reponses": ["Trois fois", "Une fois", "Deux fois", "Cinq fois"],
+    "correcte": 0
+  },
+  {
+    "question": "Qui est le premier président du Stade Rennais, en 1901 ?",
+    "reponses": ["Ghis", "Duchesne", "Ernest Folliard", "Isidore Odorico"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel ancien conseiller de Jacques Chirac a présidé le Stade Rennais ?",
+    "reponses": ["Patrick Le Lay", "Pierre Blayau", "Frédéric de Saint-Sernin", "Olivier Létang"],
+    "correcte": 2
+  },
+  {
+    "question": "Combien de matchs Jean Prouff a-t-il dirigés sur le banc du Stade Rennais ?",
+    "reponses": ["154", "212", "394", "304"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel intérimaire dirige un seul match du Stade Rennais, en mars 2021 ?",
+    "reponses": ["Philippe Bizeul", "Régis Le Bris", "Laurent Huard", "Landry Chauvin"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel entraîneur argentin arrive au Stade Rennais en novembre 2024 ?",
+    "reponses": ["Marcelo Bielsa", "Jorge Sampaoli", "Mauricio Pochettino", "Gabriel Heinze"],
+    "correcte": 1
+  },
+  {
+    "question": "Qui devient entraîneur du Stade Rennais en janvier 2025 ?",
+    "reponses": ["Franck Haise", "Julien Stéphan", "Habib Beye", "Bruno Genesio"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel entraîneur est nommé au Stade Rennais le 18 février 2026 ?",
+    "reponses": ["Habib Beye", "Walid Regragui", "Will Still", "Franck Haise"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel entraîneur est nommé au Stade Rennais en décembre 2026 ?",
+    "reponses": ["Walid Regragui", "Franck Haise", "Habib Beye", "Hervé Renard"],
+    "correcte": 0
+  },
+  {
+    "question": "Qui succède à Bruno Genesio sur le banc rennais en novembre 2023 ?",
+    "reponses": ["Habib Beye", "Julien Stéphan", "Jorge Sampaoli", "Sabri Lamouchi"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel Rennais termine meilleur buteur de Ligue 1 en 2026 ?",
+    "reponses": ["Breel Embolo", "Ludovic Blas", "Estéban Lepaul", "Mousa Al-Tamari"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel entraîneur dirige le Stade Rennais de 1998 à 2001 ?",
+    "reponses": ["Christian Gourcuff", "Guy David", "Yves Colleu", "Paul Le Guen"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel entraîneur dirige le Stade Rennais de 1993 à 1996 ?",
+    "reponses": ["Michel Le Milinaire", "Didier Notheaux", "Raymond Keruzoré", "Paul Le Guen"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel entraîneur dirige le Stade Rennais de 1987 à 1991 ?",
+    "reponses": ["Pierre Mosca", "Raymond Keruzoré", "Didier Notheaux", "Jean Vincent"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel entraîneur termine la saison 2015-2016 sur le banc du Stade Rennais ?",
+    "reponses": ["Philippe Montanier", "Christian Gourcuff", "Rolland Courbis", "Frédéric Antonetti"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel architecte signe la rénovation du stade rennais entre 1999 et 2004 ?",
+    "reponses": ["Jean Nouvel", "Rudy Ricciotti", "Christian de Portzamparc", "Bruno Gaudin"],
+    "correcte": 3
+  },
+  {
+    "question": "Qui est propriétaire du Roazhon Park ?",
+    "reponses": ["La ville de Rennes", "François Pinault", "Le Stade Rennais", "La région Bretagne"],
+    "correcte": 0
+  },
+  {
+    "question": "Dans quelle tribune du Roazhon Park se trouve le Roazhon Celtic Kop ?",
+    "reponses": ["La tribune Lorient", "La tribune Mordelles", "La tribune Vilaine", "La tribune Rennes"],
+    "correcte": 1
+  },
+  {
+    "question": "Quelle est la tribune présidentielle du Roazhon Park ?",
+    "reponses": ["La tribune Lorient", "La tribune Mordelles", "La tribune Vilaine", "La tribune Rennes"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel restaurant se trouve à l'intérieur du Roazhon Park ?",
+    "reponses": ["Le Pied de Biche", "La Cabane du Kop", "Chez Erminig", "Léon le Cochon"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel club est invité pour l'inauguration officielle du stade rennais, en octobre 1912 ?",
+    "reponses": ["Le Racing Club de France", "Le Red Star", "L'US servannaise", "L'Olympique de Marseille"],
+    "correcte": 0
+  },
+  {
+    "question": "Contre quel club le Stade Rennais établit-il son record d'affluence, le 20 août 2005 ?",
+    "reponses": ["Nantes", "Marseille", "Paris Saint-Germain", "Lyon"],
+    "correcte": 1
+  },
+  {
+    "question": "Comment s'appelle le lieu qui raconte l'histoire du club au Roazhon Park, présenté en 2019 ?",
+    "reponses": ["Le Musée Odorico", "La Maison Rouge et Noir", "La Galerie des Légendes", "L'Espace Jean-Prouff"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel nom commercial le stade rennais a-t-il failli porter en 2009 ?",
+    "reponses": ["Samsic Arena", "Winamax Park", "Super U Stadium", "Fortuneo Stadium"],
+    "correcte": 3
+  },
+  {
+    "question": "Combien de places compte environ le Roazhon Park ?",
+    "reponses": ["30 000", "18 000", "42 000", "50 000"],
+    "correcte": 0
+  },
+  {
+    "question": "De quelles couleurs étaient les sièges du stade avant de passer au rouge et noir en 2015 ?",
+    "reponses": ["Blanc et noir", "Vert, bleu et gris", "Jaune et bleu", "Orange et marron"],
+    "correcte": 1
+  },
+  {
+    "question": "En quelle année le centre d'entraînement de la Piverdière est-il inauguré ?",
+    "reponses": ["1987", "1994", "2000", "2010"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel ancien entraîneur donne son nom au centre d'entraînement du Stade Rennais ?",
+    "reponses": ["Jean Prouff", "Raymond Keruzoré", "Antoine Cuissard", "Henri Guérin"],
+    "correcte": 3
+  },
+  {
+    "question": "Comment s'appelle la mascotte du Stade Rennais ?",
+    "reponses": ["Erminig", "Riri", "Roazhig", "Breizhou"],
+    "correcte": 0
+  },
+  {
+    "question": "Quels animaux entourent le ballon sur le blason du Stade Rennais ?",
+    "reponses": ["Deux lions", "Deux hermines", "Deux cerfs", "Deux renards"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel chant breton est joué avant les matchs du Stade Rennais à domicile depuis 2009 ?",
+    "reponses": ["Tri martolod", "Kan bale an ARB", "Bro gozh ma zadoù", "La jument de Michao"],
+    "correcte": 2
+  },
+  {
+    "question": "Quelle spécialité rennaise a droit à son propre chant de supporters ?",
+    "reponses": ["Le kouign-amann", "Le far breton", "Le caramel au beurre salé", "La galette-saucisse"],
+    "correcte": 3
+  },
+  {
+    "question": "Quelle extension de site internet le Stade Rennais adopte-t-il en 2014 ?",
+    "reponses": [".bzh", ".srfc", ".foot", ".breizh"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel équipementier habille le Stade Rennais depuis 2007 ?",
+    "reponses": ["Adidas", "Puma", "Airness", "Asics"],
+    "correcte": 1
+  },
+  {
+    "question": "Quelle marque française équipe le Stade Rennais en 2004-2005 ?",
+    "reponses": ["Le Coq Sportif", "Kipsta", "Airness", "Duarig"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel est le sponsor principal du maillot rennais en 2006-2007 ?",
+    "reponses": ["Conforama", "Pfizer", "Finaref", "Samsic"],
+    "correcte": 3
+  },
+  {
+    "question": "En quelle année naît le Roazhon Celtic Kop, avant de devenir une association ?",
+    "reponses": ["1987", "1975", "1999", "2005"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel groupe de supporters rennais entièrement féminin existe de 1996 à 2001 ?",
+    "reponses": ["Les Hermines du Kop", "Red and Black Angels", "Roazhon Ladies", "Breizh Girls"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel groupe de supporters rennais, créé en 1992, aide le centre de formation du club ?",
+    "reponses": ["Allez Rennes", "Roazhon's Call", "Les Socios", "Section Roazhon Pariz"],
+    "correcte": 2
+  },
+  {
+    "question": "À quel âge Mathys Tel débute-t-il en équipe première du Stade Rennais ?",
+    "reponses": ["15 ans", "17 ans", "18 ans", "16 ans"],
+    "correcte": 3
+  },
+  {
+    "question": "Qui est le deuxième meilleur buteur de l'histoire du Stade Rennais ?",
+    "reponses": ["Daniel Rodighiero", "Laurent Pokou", "Sylvain Wiltord", "Mahi Khennane"],
+    "correcte": 0
+  },
+  {
+    "question": "Combien de buts Daniel Rodighiero a-t-il marqués avec le Stade Rennais ?",
+    "reponses": ["88", "125", "107", "140"],
+    "correcte": 1
+  },
+  {
+    "question": "Combien de matchs Benjamin Bourigeaud a-t-il joués avec le Stade Rennais ?",
+    "reponses": ["198", "254", "311", "376"],
+    "correcte": 2
+  },
+  {
+    "question": "Combien de buts Benjamin Bourigeaud a-t-il marqués avec Rennes, toutes compétitions confondues ?",
+    "reponses": ["38", "45", "91", "66"],
+    "correcte": 3
+  },
+  {
+    "question": "Contre quel club Rennes signe-t-il sa plus large victoire en première division, 8-2 en 1933 ?",
+    "reponses": ["Le Cercle athlétique de Paris", "Le Red Star", "Le Stade français", "L'Excelsior Roubaix"],
+    "correcte": 0
+  },
+  {
+    "question": "Sur quel score Rennes subit-il ses plus lourdes défaites en première division, en 1951 ?",
+    "reponses": ["6-0", "9-1", "7-2", "10-0"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel joueur est capitaine du Stade Rennais de 1959 à 1967 ?",
+    "reponses": ["René Cédolin", "Louis Cardiet", "Yves Boutet", "Antoine Cuissard"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel joueur est capitaine du Stade Rennais de 2011 à 2018 ?",
+    "reponses": ["Kader Mangane", "Benoît Costil", "Damien Da Silva", "Romain Danzé"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel Suédois est capitaine du Stade Rennais de 2008 à 2010 ?",
+    "reponses": ["Petter Hansson", "Kim Källström", "Andreas Isaksson", "Erik Edman"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel défenseur succède à Benjamin André comme capitaine en 2019 ?",
+    "reponses": ["Hamari Traoré", "Damien Da Silva", "Mexer", "Ramy Bensebaini"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel gardien devient capitaine du Stade Rennais en novembre 2023 ?",
+    "reponses": ["Brice Samba", "Alfred Gomis", "Steve Mandanda", "Romain Salin"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel défenseur devient capitaine du Stade Rennais en janvier 2025 ?",
+    "reponses": ["Lorenz Assignon", "Jérémy Jacquet", "Alidu Seidu", "Adrien Truffert"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel milieu est capitaine du Stade Rennais au début de la saison 2025-2026 ?",
+    "reponses": ["Valentin Rongier", "Mahdi Camara", "Seko Fofana", "Ludovic Blas"],
+    "correcte": 0
+  },
+  {
+    "question": "Combien de victoires de suite Rennes obtient-il à domicile en Ligue 1 en 2022-2023 ?",
+    "reponses": ["5", "10", "7", "15"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel club Rennes bat-il 6-0 au Roazhon Park en janvier 2022 ?",
+    "reponses": ["Clermont", "Lille", "Bordeaux", "Troyes"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel club Rennes bat-il 6-0 au Roazhon Park en septembre 2021 ?",
+    "reponses": ["Bordeaux", "Reims", "Brest", "Clermont"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel club Rennes bat-il 5-0 au Roazhon Park en novembre 2024 ?",
+    "reponses": ["Saint-Étienne", "Auxerre", "Le Havre", "Montpellier"],
+    "correcte": 0
+  },
+  {
+    "question": "Sur la pelouse de quel club Rennes gagne-t-il 6-1 en mars 2001 ?",
+    "reponses": ["Nantes", "Guingamp", "Lorient", "Metz"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel club amateur Rennes bat-il 6-0 en Coupe de France en janvier 2017 ?",
+    "reponses": ["Bayonne", "Pau", "Biarritz", "Concarneau"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel joueur devient en 2022 l'achat le plus cher de l'histoire du Stade Rennais ?",
+    "reponses": ["Arnaud Kalimuendo", "Arthur Theate", "Jérémy Doku", "Amine Gouiri"],
+    "correcte": 3
+  },
+  {
+    "question": "À quel club Rennes achète-t-il Amine Gouiri en 2022 ?",
+    "reponses": ["Nice", "Lyon", "Monaco", "Marseille"],
+    "correcte": 0
+  },
+  {
+    "question": "À quel club Rennes achète-t-il Jérémy Doku en 2020 ?",
+    "reponses": ["Le Club Bruges", "Anderlecht", "Genk", "Le Standard de Liège"],
+    "correcte": 1
+  },
+  {
+    "question": "À quel club Rennes achète-t-il Raphinha en 2019 ?",
+    "reponses": ["Benfica", "Le FC Porto", "Le Sporting Portugal", "Braga"],
+    "correcte": 2
+  },
+  {
+    "question": "À quel club Rennes achète-t-il Ismaïla Sarr en 2017 ?",
+    "reponses": ["Nancy", "Strasbourg", "Dijon", "Metz"],
+    "correcte": 3
+  },
+  {
+    "question": "À quel club Rennes achète-t-il Arnaud Kalimuendo en 2022 ?",
+    "reponses": ["Le Paris Saint-Germain", "Lyon", "Lille", "Monaco"],
+    "correcte": 0
+  },
+  {
+    "question": "À quel club Rennes achète-t-il Enzo Le Fée en 2023 ?",
+    "reponses": ["Nantes", "Lorient", "Brest", "Guingamp"],
+    "correcte": 1
+  },
+  {
+    "question": "À quel club Rennes achète-t-il Seko Fofana en 2025 ?",
+    "reponses": ["Al-Hilal", "Al-Ahli", "Al-Nassr", "Al-Ittihad"],
+    "correcte": 2
+  },
+  {
+    "question": "À quel club Rennes achète-t-il Brice Samba en 2025 ?",
+    "reponses": ["Marseille", "Caen", "Lille", "Lens"],
+    "correcte": 3
+  },
+  {
+    "question": "À quel club Rennes achète-t-il Martin Terrier en 2020 ?",
+    "reponses": ["Lyon", "Lille", "Strasbourg", "Nice"],
+    "correcte": 0
+  },
+  {
+    "question": "À quel club Rennes achète-t-il Lovro Majer en 2021 ?",
+    "reponses": ["Hajduk Split", "Le Dinamo Zagreb", "Rijeka", "Le Partizan Belgrade"],
+    "correcte": 1
+  },
+  {
+    "question": "À quel club Rennes achète-t-il Serhou Guirassy en 2020 ?",
+    "reponses": ["Auxerre", "Laval", "Amiens", "Reims"],
+    "correcte": 2
+  },
+  {
+    "question": "À quel club Rennes achète-t-il Arthur Theate en 2022 ?",
+    "reponses": ["Genoa", "Udinese", "Ostende", "Bologne"],
+    "correcte": 3
+  },
+  {
+    "question": "À quel club Rennes achète-t-il Estéban Lepaul en 2025 ?",
+    "reponses": ["Angers", "Le Havre", "Dijon", "Auxerre"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel Brésilien est recruté à prix d'or par le Stade Rennais en 2000 ?",
+    "reponses": ["Raphinha", "Severino Lucas", "Dudu Cearense", "Adaílton"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel attaquant brésilien, futur mondialiste en 2010, passe par Rennes au début des années 2000 ?",
+    "reponses": ["Ronaldinho", "Adriano", "Luís Fabiano", "Robinho"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel club achète Nayef Aguerd au Stade Rennais en 2022 ?",
+    "reponses": ["Newcastle", "Crystal Palace", "Everton", "West Ham"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel club achète Lovro Majer au Stade Rennais en 2023 ?",
+    "reponses": ["Wolfsburg", "Leverkusen", "Stuttgart", "Leipzig"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club achète Kamaldeen Sulemana au Stade Rennais en 2023 ?",
+    "reponses": ["Leicester", "Southampton", "Everton", "Brighton"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel club achète Lesley Ugochukwu au Stade Rennais en 2023 ?",
+    "reponses": ["Arsenal", "Tottenham", "Chelsea", "Liverpool"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel club achète Arnaud Kalimuendo au Stade Rennais en 2025 ?",
+    "reponses": ["Everton", "Leeds", "Fulham", "Nottingham Forest"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel club achète Adrien Truffert au Stade Rennais en 2025 ?",
+    "reponses": ["Bournemouth", "Brighton", "Brentford", "Southampton"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club achète Lorenz Assignon au Stade Rennais en 2025 ?",
+    "reponses": ["Fribourg", "Stuttgart", "Hoffenheim", "Francfort"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel club achète Jérémy Jacquet au Stade Rennais en 2026 ?",
+    "reponses": ["Chelsea", "Arsenal", "Liverpool", "Manchester United"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel club achète Kader Meïté au Stade Rennais en 2026 ?",
+    "reponses": ["Al-Nassr", "Al-Ahli", "Al-Ittihad", "Al-Hilal"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel club achète Asamoah Gyan au Stade Rennais en 2010 ?",
+    "reponses": ["Sunderland", "Everton", "Fulham", "Newcastle"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club achète Yann M'Vila au Stade Rennais en 2013 ?",
+    "reponses": ["Le Zénith", "Le Rubin Kazan", "Le Spartak Moscou", "Le CSKA Moscou"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel club achète John Utaka au Stade Rennais en 2007 ?",
+    "reponses": ["Blackburn", "Bolton", "Portsmouth", "Wigan"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel club achète Shabani Nonda au Stade Rennais en 2000 ?",
+    "reponses": ["Paris Saint-Germain", "Lyon", "Marseille", "Monaco"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel club achète Stéphane Mbia au Stade Rennais en 2009 ?",
+    "reponses": ["Marseille", "Lyon", "Lille", "Bordeaux"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club achète Joris Gnagnon au Stade Rennais en 2018 ?",
+    "reponses": ["Valence", "Séville", "Villarreal", "Le Betis"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel club achète Ramy Bensebaini au Stade Rennais en 2019 ?",
+    "reponses": ["Schalke 04", "Francfort", "Mönchengladbach", "Wolfsburg"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel défenseur formé à Rennes rejoint le Bayer Leverkusen en 2024 ?",
+    "reponses": ["Warmed Omari", "Guéla Doué", "Adrien Truffert", "Jeanuël Belocian"],
+    "correcte": 3
+  },
+  {
+    "question": "Dans quel club jouait Édouard Mendy juste avant de signer à Rennes en 2019 ?",
+    "reponses": ["Reims", "Angers", "Lorient", "Brest"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien Rennais est champion olympique avec la France en 1984 ?",
+    "reponses": ["Patrice Rio", "Guy Lacombe", "Pierrick Hiard", "Yannick Stopyra"],
+    "correcte": 1
+  },
+  {
+    "question": "Quelle médaille Doué, Kalimuendo et Truffert remportent-ils aux Jeux de Paris 2024 ?",
+    "reponses": ["L'or", "Le bronze", "L'argent", "Aucune"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel champion du monde 2018 joue au Stade Rennais en 2020 ?",
+    "reponses": ["Benjamin Pavard", "Adil Rami", "Florian Thauvin", "Steven Nzonzi"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel gardien passé par Rennes est champion du monde avec la France en 1998 ?",
+    "reponses": ["Bernard Lama", "Fabien Barthez", "Lionel Charbonnier", "Christophe Revault"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien Rennais gagne la Ligue des champions 2022 et 2024 avec le Real Madrid ?",
+    "reponses": ["Ousmane Dembélé", "Eduardo Camavinga", "Nayef Aguerd", "Mathys Tel"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel ancien Rennais gagne la Ligue des champions 2008 avec Manchester United ?",
+    "reponses": ["Sylvain Wiltord", "Anthony Réveillère", "Mikaël Silvestre", "Ousmane Dabo"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel ancien Rennais gagne la Ligue des champions 2007 avec l'AC Milan ?",
+    "reponses": ["Mikaël Silvestre", "Jimmy Briand", "Alou Diarra", "Yoann Gourcuff"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel joueur passé par Rennes gagne la Ligue des champions 2005 avec Liverpool ?",
+    "reponses": ["Djimi Traoré", "Mikaël Silvestre", "Lamine Diatta", "Abdeslam Ouaddou"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel ancien Rennais gagne l'Europa League 2014 et 2015 avec Séville ?",
+    "reponses": ["Steven Nzonzi", "Stéphane Mbia", "Julien Escudé", "Loïc Badé"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel ancien défenseur rennais gagne l'Europa League 2023 avec Séville ?",
+    "reponses": ["Nayef Aguerd", "Joris Gnagnon", "Loïc Badé", "Warmed Omari"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel ancien Rennais gagne la Ligue Europa Conférence 2023 avec West Ham ?",
+    "reponses": ["Loïc Badé", "Lovro Majer", "Kamaldeen Sulemana", "Nayef Aguerd"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel ancien Rennais gagne la Copa Libertadores 2018 avec River Plate ?",
+    "reponses": ["Juan Quintero", "Victor Hugo Montaño", "Raphinha", "Luís Fabiano"],
+    "correcte": 0
+  },
+  {
+    "question": "Quels anciens Rennais gagnent la Ligue des champions 2025 avec Paris ?",
+    "reponses": ["Camavinga et Dembélé", "Désiré Doué et Ousmane Dembélé", "Doué et Kalimuendo", "Tel et Dembélé"],
+    "correcte": 1
+  },
+  {
+    "question": "Combien de sélections Sylvain Wiltord compte-t-il en équipe de France ?",
+    "reponses": ["54", "71", "92", "116"],
+    "correcte": 2
+  },
+  {
+    "question": "Combien de buts Sylvain Wiltord a-t-il marqués en équipe de France ?",
+    "reponses": ["12", "19", "37", "26"],
+    "correcte": 3
+  },
+  {
+    "question": "Qui a le plus de sélections en équipe de France pendant son passage au Stade Rennais ?",
+    "reponses": ["Yann M'Vila", "Jean Prouff", "Eduardo Camavinga", "Jimmy Briand"],
+    "correcte": 0
+  },
+  {
+    "question": "Combien de joueurs du Stade Rennais participent à la Coupe du monde 2022 ?",
+    "reponses": ["3", "8", "5", "12"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel joueur du Stade Rennais est dans le groupe France à la Coupe du monde 2022 ?",
+    "reponses": ["Adrien Truffert", "Martin Terrier", "Steve Mandanda", "Benjamin Bourigeaud"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel joueur du Stade Rennais est dans le groupe France à la Coupe du monde 2026 ?",
+    "reponses": ["Estéban Lepaul", "Ludovic Blas", "Valentin Rongier", "Brice Samba"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel joueur du Stade Rennais est dans le groupe France à l'Euro 2016 ?",
+    "reponses": ["Benoît Costil", "Romain Danzé", "Paul-Georges Ntep", "Ousmane Dembélé"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel joueur du Stade Rennais est dans le groupe France à l'Euro 2012 ?",
+    "reponses": ["Julien Féret", "Yann M'Vila", "Benoît Costil", "Romain Danzé"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel gardien figure dans l'équipe du siècle du Stade Rennais, désignée en 2001 ?",
+    "reponses": ["Bernard Lama", "Louis Pinat", "Pierrick Hiard", "Christophe Revault"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel journal désigne l'équipe du siècle du Stade Rennais en 2001 ?",
+    "reponses": ["L'Équipe", "Le Télégramme", "France Football", "Ouest-France"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel Rennais est élu meilleur joueur de Division 1 par France Football en 1961 ?",
+    "reponses": ["Mahi Khennane", "Antoine Cuissard", "Yves Boutet", "Giovanni Pellegrini"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel Rennais est élu meilleur joueur de Division 2 en 1994 ?",
+    "reponses": ["Sylvain Wiltord", "Jocelyn Gourvennec", "François Denis", "Patrick Delamontagne"],
+    "correcte": 1
+  },
+  {
+    "question": "Qui est le meilleur buteur du Stade Rennais lors de la saison 1988-1989 ?",
+    "reponses": ["François Omam-Biyik", "Laurent Delamontagne", "Erik van den Boogaard", "Mario Relmy"],
+    "correcte": 2
+  },
+  {
+    "question": "Qui est le meilleur buteur du Stade Rennais lors de la saison 1994-1995 ?",
+    "reponses": ["Sylvain Wiltord", "Jocelyn Gourvennec", "Stéphane Guivarc'h", "Marco Grassi"],
+    "correcte": 3
+  },
+  {
+    "question": "Qui est le meilleur buteur du Stade Rennais lors de la saison 1995-1996 ?",
+    "reponses": ["Sylvain Wiltord", "Marco Grassi", "Stéphane Guivarc'h", "Kaba Diawara"],
+    "correcte": 0
+  },
+  {
+    "question": "Qui est le meilleur buteur du Stade Rennais lors de la saison 2007-2008 ?",
+    "reponses": ["Jimmy Briand", "Mickaël Pagis", "Jérôme Leroy", "Olivier Thomert"],
+    "correcte": 1
+  },
+  {
+    "question": "Qui est le meilleur buteur du Stade Rennais lors de la saison 2009-2010 ?",
+    "reponses": ["Ismaël Bangoura", "Jimmy Briand", "Asamoah Gyan", "Jérôme Leroy"],
+    "correcte": 2
+  },
+  {
+    "question": "Qui est le meilleur buteur du Stade Rennais lors de la saison 2010-2011 ?",
+    "reponses": ["Razak Boukari", "Jérôme Leroy", "Jirès Kembo Ekoko", "Victor Hugo Montaño"],
+    "correcte": 3
+  },
+  {
+    "question": "Qui est le meilleur buteur du Stade Rennais lors de la saison 2014-2015 ?",
+    "reponses": ["Paul-Georges Ntep", "Ola Toivonen", "Pedro Henrique", "Abdoulaye Doucouré"],
+    "correcte": 0
+  },
+  {
+    "question": "Qui est le meilleur buteur du Stade Rennais lors de la saison 2018-2019 ?",
+    "reponses": ["Hatem Ben Arfa", "M'Baye Niang", "Ismaïla Sarr", "Benjamin Bourigeaud"],
+    "correcte": 1
+  },
+  {
+    "question": "Qui est le meilleur buteur du Stade Rennais lors de la saison 2020-2021 ?",
+    "reponses": ["Martin Terrier", "M'Baye Niang", "Serhou Guirassy", "Benjamin Bourigeaud"],
+    "correcte": 2
+  },
+  {
+    "question": "Qui est le meilleur buteur du Stade Rennais lors de la saison 2021-2022 ?",
+    "reponses": ["Gaëtan Laborde", "Benjamin Bourigeaud", "Serhou Guirassy", "Martin Terrier"],
+    "correcte": 3
+  },
+  {
+    "question": "Qui est le meilleur buteur du Stade Rennais lors de la saison 2022-2023 ?",
+    "reponses": ["Amine Gouiri", "Martin Terrier", "Arnaud Kalimuendo", "Benjamin Bourigeaud"],
+    "correcte": 0
+  },
+  {
+    "question": "Qui est le meilleur buteur du Stade Rennais lors de la saison 2024-2025 ?",
+    "reponses": ["Ludovic Blas", "Arnaud Kalimuendo", "Amine Gouiri", "Kader Meïté"],
+    "correcte": 1
+  },
+  {
+    "question": "À quelle place le Stade Rennais termine-t-il en Ligue 1 en 2018 ?",
+    "reponses": ["3e", "8e", "5e", "11e"],
+    "correcte": 2
+  },
+  {
+    "question": "À quelle place le Stade Rennais termine-t-il en Ligue 1 en 2022 ?",
+    "reponses": ["2e", "6e", "9e", "4e"],
+    "correcte": 3
+  },
+  {
+    "question": "À quelle place le Stade Rennais termine-t-il en Ligue 1 en 2026 ?",
+    "reponses": ["6e", "4e", "9e", "12e"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club espagnol Rennes élimine-t-il en seizième de finale de Ligue Europa 2019 ?",
+    "reponses": ["L'Atlético Madrid", "Le Betis Séville", "Villarreal", "Osasuna"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel Rennais marque dès la 2e minute du seizième de finale aller de Ligue Europa 2019 ?",
+    "reponses": ["M'Baye Niang", "Hatem Ben Arfa", "Adrien Hunou", "Ismaïla Sarr"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel club élimine Rennes en huitième de finale de Ligue Europa Conférence en 2022 ?",
+    "reponses": ["Tottenham", "West Ham", "La Roma", "Leicester"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel club élimine Rennes aux tirs au but en barrage de Ligue Europa en 2023 ?",
+    "reponses": ["Le Chakhtar Donetsk", "Le Dynamo Kiev", "Fenerbahçe", "Galatasaray"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club italien élimine Rennes en barrage de Ligue Europa en 2024 ?",
+    "reponses": ["La Roma", "L'AC Milan", "La Lazio", "L'Atalanta"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel Rennais marque un triplé en barrage retour de Ligue Europa en 2024 ?",
+    "reponses": ["Arnaud Kalimuendo", "Martin Terrier", "Benjamin Bourigeaud", "Amine Gouiri"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel club norvégien Rennes élimine-t-il en 2021 pour entrer en Ligue Europa Conférence ?",
+    "reponses": ["Molde", "Bodø/Glimt", "Brann", "Rosenborg"],
+    "correcte": 3
+  },
+  {
+    "question": "Qui marque le premier but du Stade Rennais en Ligue Europa Conférence, en 2021 ?",
+    "reponses": ["Nayef Aguerd", "Gaëtan Laborde", "Martin Terrier", "Jérémy Doku"],
+    "correcte": 0
+  },
+  {
+    "question": "Qui marque le premier but du Stade Rennais en Coupe de l'UEFA, contre Osasuna en 2005 ?",
+    "reponses": ["John Utaka", "Alexander Frei", "Jimmy Briand", "Youssouf Hadji"],
+    "correcte": 1
+  },
+  {
+    "question": "Dans quelle ville chinoise Rennes joue-t-il le Trophée des champions 2019 ?",
+    "reponses": ["Pékin", "Shanghai", "Shenzhen", "Canton"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel Rennais marque lors du Trophée des champions 2019 contre Paris ?",
+    "reponses": ["M'Baye Niang", "Romain Del Castillo", "Benjamin Bourigeaud", "Adrien Hunou"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel club élimine Rennes en demi-finale de Coupe de France en 2020 ?",
+    "reponses": ["Saint-Étienne", "Paris Saint-Germain", "Lyon", "Lille"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel club élimine Rennes en demi-finale de Coupe de France en 2024 ?",
+    "reponses": ["Lyon", "Paris Saint-Germain", "Valenciennes", "Marseille"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel club italien partage le groupe de Rennes en Ligue Europa 2019-2020 ?",
+    "reponses": ["La Roma", "Naples", "La Lazio", "La Fiorentina"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel club roumain partage le groupe de Rennes en Ligue Europa 2019-2020 ?",
+    "reponses": ["Le Steaua Bucarest", "Craiova", "Le Dinamo Bucarest", "Cluj"],
+    "correcte": 3
+  },
+  {
+    "question": "Sur quel score Rennes gagne-t-il la séance de tirs au but de la finale 2019 ?",
+    "reponses": ["6-5", "4-3", "5-3", "8-7"],
+    "correcte": 0
+  },
+  {
+    "question": "Combien de Coupes Gambardella le Stade Rennais a-t-il gagnées jusqu'en 2025 ?",
+    "reponses": ["Une", "Quatre", "Deux", "Sept"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel futur international marque en finale de la Coupe Gambardella 2003 gagnée par Rennes ?",
+    "reponses": ["Yann M'Vila", "Ousmane Dembélé", "Jimmy Briand", "Yacine Brahimi"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel club Rennes bat-il en finale de la Coupe Gambardella 2008 ?",
+    "reponses": ["Strasbourg", "Auxerre", "Monaco", "Bordeaux"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel club Rennes bat-il en finale de la Coupe Gambardella 2025 ?",
+    "reponses": ["Dijon", "Lille", "Auxerre", "Angers"],
+    "correcte": 0
+  },
+  {
+    "question": "Quel Rennais marque à la 89e minute de la finale de la Coupe Gambardella 2025 ?",
+    "reponses": ["Mathys Tel", "Kader Meïté", "Jérémy Jacquet", "Désiré Doué"],
+    "correcte": 1
+  },
+  {
+    "question": "Quel futur entraîneur du Stade Rennais gagne la Coupe Gambardella 1973 comme joueur ?",
+    "reponses": ["Raymond Keruzoré", "Guy Lacombe", "Christian Gourcuff", "Paul Le Guen"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel Rennais marque un triplé en finale du championnat de France U19 en 2019 ?",
+    "reponses": ["Eduardo Camavinga", "Georginio Rutter", "Yann Gboho", "Lucas Da Cunha"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel ancien joueur prend la direction du centre de formation rennais en 1987 ?",
+    "reponses": ["Patrick Rampillon", "Pierrick Hiard", "Raymond Keruzoré", "Laurent Huard"],
+    "correcte": 0
+  },
+  {
+    "question": "Qui marque le premier but du Stade Rennais en Coupe Intertoto, en 1996 ?",
+    "reponses": ["Sylvain Wiltord", "Stéphane Guivarc'h", "Marco Grassi", "Shabani Nonda"],
+    "correcte": 1
+  },
+  {
+    "question": "Dans quel pays est né Eduardo Camavinga ?",
+    "reponses": ["RD Congo", "Cap-Vert", "Angola", "France"],
+    "correcte": 2
+  },
+  {
+    "question": "Dans quelle ville est né Ousmane Dembélé ?",
+    "reponses": ["Évreux", "Rennes", "Rouen", "Vernon"],
+    "correcte": 3
+  },
+  {
+    "question": "Dans quelle ville est né Désiré Doué ?",
+    "reponses": ["Angers", "Rennes", "Nantes", "Laval"],
+    "correcte": 0
+  },
+  {
+    "question": "Dans quelle ville est né Raphinha ?",
+    "reponses": ["Rio de Janeiro", "Porto Alegre", "São Paulo", "Recife"],
+    "correcte": 1
+  },
+  {
+    "question": "Dans quelle ville est né Benjamin Bourigeaud ?",
+    "reponses": ["Lens", "Lille", "Calais", "Arras"],
+    "correcte": 2
+  },
+  {
+    "question": "Quel attaquant de l'effectif rennais de 2019 est né à Washington ?",
+    "reponses": ["M'Baye Niang", "Armand Laurienté", "Romain Del Castillo", "Jordan Siebatcheu"],
+    "correcte": 3
+  },
+  {
+    "question": "De quel international français Édouard Mendy est-il le cousin ?",
+    "reponses": ["Ferland Mendy", "Benjamin Mendy", "Steve Mandanda", "Patrice Evra"],
+    "correcte": 0
+  },
+  {
+    "question": "En quelle année le Stade Rennais crée-t-il sa section féminine ?",
+    "reponses": ["2011", "2021", "2015", "2025"],
+    "correcte": 1
+  },
+  {
+    "question": "Qui est le plus jeune buteur de l'histoire du Stade Rennais ?",
+    "reponses": ["Mathys Tel", "Ousmane Dembélé", "Eduardo Camavinga", "Désiré Doué"],
+    "correcte": 2
+  },
+  {
+    "question": "Contre quelle sélection l'équipe de France joue-t-elle son premier match à Rennes, en 2004 ?",
+    "reponses": ["L'Irlande", "La Croatie", "La Suède", "La Bosnie-Herzégovine"],
+    "correcte": 3
+  },
+  {
+    "question": "Quel sélectionneur dirige les Bleus pour la première fois à Rennes, en août 2004 ?",
+    "reponses": ["Raymond Domenech", "Jacques Santini", "Didier Deschamps", "Laurent Blanc"],
+    "correcte": 0
+  }
+]

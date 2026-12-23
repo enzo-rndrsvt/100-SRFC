@@ -4,5 +4,10 @@
     "bonEcart": 2,
     "bonResultat": 1
   },
-  "joursAvantPublication": 30
+  "joursAvantPublication": 30,
+  "quiz": {
+    "heure": 19,
+    "questions": 10,
+    "secondes": 20
+  }
 }

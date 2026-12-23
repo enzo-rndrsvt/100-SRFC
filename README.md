@@ -1,6 +1,6 @@
 # 100% SRFC
 
-Bot Discord autour du Stade Rennais FC. Première fonctionnalité : les pronos sur les matchs du club, avec un classement par saison.
+Bot Discord autour du Stade Rennais FC. Il propose des pronos sur les matchs du club et un quiz quotidien, chacun avec son classement par saison.
 
 ## Fonctionnalités
 
@@ -21,6 +21,14 @@ Bot Discord autour du Stade Rennais FC. Première fonctionnalité : les pronos s
 
 Le classement repart à zéro chaque saison, en juillet. À égalité de points, le plus de scores exacts passe devant.
 
+**Quiz**
+- Tous les jours à 19h, le bot poste un quiz de 10 questions sur le Stade Rennais, ouvert jusqu'au lendemain 19h.
+- Chaque question s'ouvre dans une fenêtre, avec 20 secondes pour répondre. Le chrono est vérifié par le bot : fermer la fenêtre ne l'arrête pas, et une réponse en retard ne compte pas.
+- Le joueur voit son score et son récap à la fin du quiz, pas entre les questions.
+- L'ordre des réponses change pour chaque joueur, et les solutions ne sont données que le lendemain, avec le podium.
+- 1 point par bonne réponse. À égalité, le plus rapide en moyenne passe devant.
+- Les questions sont dans `quiz/questions.json`. Une question ne revient que quand toutes les autres ont été posées.
+
 **Matchs** : `/matchs` affiche le prochain match, la forme, le bilan de la saison, les derniers résultats et le calendrier.
 
 Les matchs et les scores viennent de l'API publique d'ESPN (non officielle, sans clé). Des commandes admin servent de secours si elle plante.
@@ -34,6 +42,7 @@ Les matchs et les scores viennent de l'API publique d'ESPN (non officielle, sans
 | `/classement` | Classement de la saison, ou d'une saison passée |
 | `/mes-pronos` | Ses pronos, ses points et ses bonus/pénalités |
 | `/ticket` | Le ticket d'un de ses pronos, tamponné après le match |
+| `/classement-quiz` | Classement du quiz de la saison, ou d'une saison passée |
 | `/conditions` | Conditions d'utilisation |
 | `/confidentialite` | Politique de confidentialité |
 
@@ -87,6 +96,7 @@ Pour que la mention fonctionne, le rôle des pronos doit être mentionnable : Pa
 | `SALON_PRONOS_ID` | Id du salon des pronos et des récaps (obligatoire) |
 | `ROLE_PRONOS_ID` | Id du rôle mentionné à chaque prono (vide : pas de mention) |
 | `SALON_ERREURS_ID` | Id du salon où le bot envoie ses erreurs (vide : console seulement) |
+| `SALON_QUIZ_ID` | Id du salon du quiz (vide : pas de quiz) |
 | `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD`, `DB_NAME` | Connexion MySQL |
 
 **`config.json`**
@@ -95,6 +105,7 @@ Pour que la mention fonctionne, le rôle des pronos doit être mentionnable : Pa
 |---|---|
 | `points` | Barème : `scoreExact`, `bonEcart`, `bonResultat` |
 | `joursAvantPublication` | Nombre de jours avant le match où le prono est posté. Sans cette clé : dès que l'heure est connue |
+| `quiz` | `heure` du quiz (heure de Paris), nombre de `questions` par jour, `secondes` par question |
 
 Les points sont recalculés à chaque affichage : changer le barème change tout le classement de la saison. Après une modification, redémarrer le bot.
 
@@ -141,24 +152,31 @@ config.json         réglages
 commands/
   general/          help, matchs, conditions, confidentialite
   pronos/           admin, classement, mes-pronos, ticket
+  quiz/             classement-quiz
 events/             ready (démarrage, synchro), interactionCreate (commandes, boutons, fenêtres)
 pronos/
   index.js          déroulé d'un match : publication, fermeture, récap, synchro, statut du bot
   regles.js         points, classement, saison, dates
   ticket.js         dessin du ticket de match
+quiz/
+  index.js          quiz du jour : publication, questions chronométrées, résultats
+  regles.js         tirage des questions, chrono, horaire
+  questions.json    liste des questions ("correcte" : place de la bonne réponse, 0 pour la première)
 assets/             police du ticket et sa licence
 lib/
   db.js             requêtes MySQL, création et migration des tables
   espn.js           appel à l'API ESPN
   erreurs.js        envoi des erreurs dans un salon, au plus une fois par heure
   categories.js     catégories des aides
+  classement.js     commande de classement avec pages, commune aux pronos et au quiz
+  file.js           file d'attente, pour ne jamais lancer deux synchros en parallèle
 tests/              tests des règles
 scripts/test-api.js affiche ce que renvoie ESPN
 ```
 
 **Synchro** : toutes les 5 minutes, plus un minuteur calé sur le prochain événement (publication ou coup d'envoi). Les synchros ne tournent jamais en parallèle. Un score saisi par un admin n'est jamais écrasé par ESPN.
 
-**Base** : trois tables, `matchs`, `pronos` et `ajustements` (bonus et pénalités). Les matchs supprimés restent en base avec `supprime = 1`. Les dates sont en heure de Paris, quel que soit le fuseau du serveur.
+**Base** : `matchs`, `pronos`, `ajustements` (bonus et pénalités), `quiz` (un par jour) et `quiz_reponses`. Les matchs supprimés restent en base avec `supprime = 1`. Les dates sont en heure de Paris, quel que soit le fuseau du serveur.
 
 ### Ajouter une commande
 

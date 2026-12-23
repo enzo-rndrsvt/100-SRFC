@@ -9,6 +9,7 @@ const { getMatchs } = require('../lib/espn');
 const { calculerPoints } = require('./regles');
 const { ticket } = require('./ticket');
 const { signalerErreur } = require('../lib/erreurs');
+const { unParUn } = require('../lib/file');
 
 let logo = null; // logo du club, mis à jour à chaque synchro ESPN
 let minuteur = null; // synchro programmée à la prochaine publication ou au prochain coup d'envoi
@@ -140,12 +141,7 @@ function statut(client, m) {
 }
 
 // Une synchro à la fois : sinon la boucle et /admin pourraient publier deux fois le même match.
-let file = Promise.resolve();
-function sync(client) {
-  const tour = file.then(() => faireSync(client));
-  file = tour.catch(() => {});
-  return tour;
-}
+const sync = unParUn(faireSync);
 
 const matchOuvert = async (interaction) => {
   const m = await db.getMatch(Number(interaction.customId.split(':')[1]));
