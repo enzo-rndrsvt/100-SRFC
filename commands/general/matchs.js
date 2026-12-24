@@ -29,7 +29,7 @@ function carteProchain(m, logo) {
     );
 }
 
-function carteForme(joues, suivants, logo) {
+function carteForme(joues, suivants, logo, maj) {
   const saison = saisonDe(new Date());
   const officiels = joues.filter((m) => saisonDe(m.date) === saison && m.competition !== 'Club Friendly');
   const compte = (test) => officiels.filter((m) => test(ecart(m))).length;
@@ -41,7 +41,7 @@ function carteForme(joues, suivants, logo) {
     .setTitle('Forme et calendrier')
     .setThumbnail(logo ?? null)
     .setFooter({ text: 'Données ESPN' })
-    .setTimestamp();
+    .setTimestamp(maj);
   if (derniers.length) {
     embed.addFields(
       { name: 'Forme', value: derniers.map(pastille).reverse().join(' '), inline: true }, // du plus ancien au plus récent
@@ -75,10 +75,10 @@ function carteForme(joues, suivants, logo) {
 module.exports = {
   data: new SlashCommandBuilder().setName('matchs').setDescription('Derniers résultats et prochains matchs du SRFC'),
   async execute(interaction) {
-    await interaction.deferReply(); // l'appel à ESPN peut dépasser les 3 s que Discord laisse pour répondre
-    const { logo, joues, aVenir } = await getMatchs();
+    await interaction.deferReply(); // au démarrage, l'appel à ESPN peut dépasser les 3 s que Discord laisse pour répondre
+    const { logo, joues, aVenir, maj } = await getMatchs();
     const [prochain, ...suivants] = aVenir;
-    const cartes = [carteForme(joues, suivants.slice(0, 5), logo)];
+    const cartes = [carteForme(joues, suivants.slice(0, 5), logo, maj)];
     if (prochain) cartes.unshift(carteProchain(prochain, logo));
     await interaction.editReply({ embeds: cartes });
   },

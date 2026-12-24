@@ -39,10 +39,9 @@ Les matchs et les scores viennent de l'API publique d'ESPN (non officielle, sans
 |---|---|
 | `/help` | Liste des commandes |
 | `/matchs` | Derniers résultats et prochains matchs |
-| `/classement` | Classement de la saison, ou d'une saison passée |
+| `/classement` | Classement des pronos ou du quiz (option `jeu`), pour la saison ou une saison passée |
 | `/mes-pronos` | Ses pronos, ses points et ses bonus/pénalités |
 | `/ticket` | Le ticket d'un de ses pronos, tamponné après le match |
-| `/classement-quiz` | Classement du quiz de la saison, ou d'une saison passée |
 | `/conditions` | Conditions d'utilisation |
 | `/confidentialite` | Politique de confidentialité |
 
@@ -97,6 +96,7 @@ Pour que la mention fonctionne, le rôle des pronos doit être mentionnable : Pa
 | `ROLE_PRONOS_ID` | Id du rôle mentionné à chaque prono (vide : pas de mention) |
 | `SALON_ERREURS_ID` | Id du salon où le bot envoie ses erreurs (vide : console seulement) |
 | `SALON_QUIZ_ID` | Id du salon du quiz (vide : pas de quiz) |
+| `ROLE_QUIZ_ID` | Id du rôle mentionné à chaque quiz (vide : pas de mention) |
 | `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD`, `DB_NAME` | Connexion MySQL |
 
 **`config.json`**
@@ -150,9 +150,8 @@ git pull && npm ci --omit=dev && systemctl restart 100-srfc
 index.js            point d'entrée : charge les commandes et les événements
 config.json         réglages
 commands/
-  general/          help, matchs, conditions, confidentialite
-  pronos/           admin, classement, mes-pronos, ticket
-  quiz/             classement-quiz
+  general/          help, classement, matchs, conditions, confidentialite
+  pronos/           admin, mes-pronos, ticket
 events/             ready (démarrage, synchro), interactionCreate (commandes, boutons, fenêtres)
 pronos/
   index.js          déroulé d'un match : publication, fermeture, récap, synchro, statut du bot
@@ -168,13 +167,19 @@ lib/
   espn.js           appel à l'API ESPN
   erreurs.js        envoi des erreurs dans un salon, au plus une fois par heure
   categories.js     catégories des aides
-  classement.js     commande de classement avec pages, commune aux pronos et au quiz
   file.js           file d'attente, pour ne jamais lancer deux synchros en parallèle
-tests/              tests des règles
+tests/              tests
 scripts/test-api.js affiche ce que renvoie ESPN
 ```
 
-**Synchro** : toutes les 5 minutes, plus un minuteur calé sur le prochain événement (publication ou coup d'envoi). Les synchros ne tournent jamais en parallèle. Un score saisi par un admin n'est jamais écrasé par ESPN.
+**Synchro** : toutes les 5 minutes, plus un minuteur calé sur le prochain événement (publication ou coup d'envoi). Elle travaille sur la base et n'appelle ESPN que si c'est utile :
+
+- au démarrage, puis toutes les 6 heures (horaires modifiés, nouveaux matchs)
+- juste avant de publier ou de fermer un match, au cas où il est reporté
+- toutes les 5 minutes en attendant un score, de 1h45 à 5h après le coup d'envoi
+- avec `/admin sync`
+
+Si ESPN est en panne, le bot réessaie au bout de 30 minutes. `/matchs` réutilise les dernières données reçues. Les synchros ne tournent jamais en parallèle. Un score saisi par un admin n'est jamais écrasé par ESPN.
 
 **Base** : `matchs`, `pronos`, `ajustements` (bonus et pénalités), `quiz` (un par jour) et `quiz_reponses`. Les matchs supprimés restent en base avec `supprime = 1`. Les dates sont en heure de Paris, quel que soit le fuseau du serveur.
 
@@ -182,10 +187,12 @@ scripts/test-api.js affiche ce que renvoie ESPN
 
 Créer `commands/<categorie>/<nom>.js` qui exporte `data` (un `SlashCommandBuilder`) et `execute(interaction)`. Le dossier donne la catégorie dans `/help`. Pour une nouvelle catégorie, ajouter son nom affiché dans `lib/categories.js`. Une commande avec `setDefaultMemberPermissions` apparaît dans `/admin help` au lieu de `/help`.
 
+Pour le classement d'un nouveau jeu, pas de nouvelle commande : ajouter une entrée dans `JEUX`, en haut de `commands/general/classement.js`.
+
 ## Tests
 
 ```bash
-npm test            # règles : points, classement, saison, dates
+npm test            # points, classement, saison, dates, quiz, rythme des appels à ESPN
 npm run test:api    # affiche les matchs renvoyés par ESPN
 ```
 

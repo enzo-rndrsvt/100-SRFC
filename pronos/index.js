@@ -5,7 +5,7 @@ const {
 } = require('discord.js');
 const config = require('../config.json');
 const db = require('../lib/db');
-const { getMatchs } = require('../lib/espn');
+const espn = require('../lib/espn');
 const { calculerPoints } = require('./regles');
 const { ticket } = require('./ticket');
 const { signalerErreur } = require('../lib/erreurs');
@@ -16,6 +16,13 @@ let minuteur = null; // synchro programmée à la prochaine publication ou au pr
 const DELAI_MAX = 2 ** 31 - 1; // au-delà (~24 jours), setTimeout se déclencherait tout de suite
 // Sans "joursAvantPublication" dans config.json : pas de limite, le match est publié dès qu'il est le prochain.
 const AVANCE_PUBLICATION = (config.joursAvantPublication ?? Infinity) * 86400_000;
+
+// Rythme des appels à ESPN (voir espnUtile).
+const MINUTE = 60_000;
+const ENTRE_CALENDRIERS = 360 * MINUTE; // horaires modifiés, tirages de coupe
+const APRES_PANNE = 30 * MINUTE;
+const SCORE_ATTENDU = { des: 105 * MINUTE, jusque: 300 * MINUTE }; // après le coup d'envoi, prolongation comprise
+let prochainCalendrier = 0;
 
 const titre = (m) => `${m.domicile} - ${m.exterieur}`;
 const ts = (date) => Math.floor(date / 1000);
@@ -96,22 +103,38 @@ async function recap(client, m) {
   await db.setRecapEnvoye(m.id);
 }
 
-async function faireSync(client) {
-  try {
-    const espn = await getMatchs();
-    logo = espn.logo ?? logo;
-    for (const m of [...espn.joues, ...espn.aVenir]) await db.upsertEspn(m);
-  } catch (err) {
-    // ESPN en panne : on continue avec ce qui est en base (matchs et scores ajoutés par /admin).
-    await signalerErreur(client, 'ESPN injoignable', err);
+// On n'ouvre que le prochain match, quand son heure est confirmée et au plus "joursAvantPublication" jours avant.
+const aPublier = (m, maintenant) => m && m.heure_confirmee && !m.message_id && m.date - maintenant <= AVANCE_PUBLICATION;
+
+// La synchro passe toutes les 5 minutes, mais n'appelle ESPN que s'il peut y avoir du nouveau.
+async function espnUtile(maintenant) {
+  if (maintenant >= prochainCalendrier) return true;
+  // Juste avant de publier ou de fermer un match : il a pu être reporté.
+  const prochain = await db.prochainMatch(maintenant);
+  const concernes = [...(aPublier(prochain, maintenant) ? [prochain] : []), ...(await db.aFermer(maintenant))];
+  if (concernes.some((m) => m.espn_id)) return true;
+  const { des, jusque } = SCORE_ATTENDU;
+  return (await db.sansScore(new Date(maintenant - jusque), new Date(maintenant - des))).length > 0;
+}
+
+// forcer : appelle ESPN quoi qu'il arrive (/admin sync).
+async function faireSync(client, forcer = false) {
+  if (forcer || (await espnUtile(new Date()))) {
+    try {
+      const recus = await espn.actualiser();
+      logo = recus.logo ?? logo;
+      for (const m of [...recus.joues, ...recus.aVenir]) await db.upsertEspn(m);
+      prochainCalendrier = Date.now() + ENTRE_CALENDRIERS;
+    } catch (err) {
+      // ESPN en panne : on continue avec ce qui est en base (matchs et scores ajoutés par /admin).
+      prochainCalendrier = Date.now() + APRES_PANNE;
+      await signalerErreur(client, 'ESPN injoignable', err);
+    }
   }
   const maintenant = new Date();
   for (const m of await db.aMettreAJour()) await mettreAJour(client, m);
-  // On n'ouvre que le prochain match, quand son heure est confirmée et au plus "joursAvantPublication" jours avant.
   const prochain = await db.prochainMatch(maintenant);
-  if (prochain && prochain.heure_confirmee && !prochain.message_id && prochain.date - maintenant <= AVANCE_PUBLICATION) {
-    await publier(client, prochain);
-  }
+  if (aPublier(prochain, maintenant)) await publier(client, prochain);
   for (const m of await db.aFermer(maintenant)) await fermer(client, m);
   for (const m of await db.aRecapituler()) await recap(client, m);
 

@@ -37,7 +37,13 @@ async function publier(salon, q) {
         'Une seule réponse par question, 1 point par bonne réponse. À égalité, le plus rapide gagne.\n\n' +
         `Ton score s'affiche à la fin. Tu as jusqu'à demain ${heure}h pour jouer, et les bonnes réponses seront données à ce moment-là.`,
     );
-  const message = await salon.send({ embeds: [embed], components: [bouton(q.jour, 'Jouer')] });
+  const role = process.env.ROLE_QUIZ_ID;
+  const message = await salon.send({
+    content: role ? `<@&${role}>` : undefined,
+    embeds: [embed],
+    components: [bouton(q.jour, 'Jouer')],
+    allowedMentions: { roles: role ? [role] : [] },
+  });
   await db.setMessageQuiz(q.jour, message.id);
 }
 
@@ -57,7 +63,7 @@ async function terminer(salon, q) {
       .setDescription(
         `${podium.join('\n') || "Personne n'a joué cette fois."}\n\n**Bonnes réponses**\n${solutions.join('\n')}`.slice(0, 4096),
       )
-      .setFooter({ text: `${joueurs.length} joueur(s) · Classement : /classement-quiz` });
+      .setFooter({ text: `${joueurs.length} joueur(s) · Classement : /classement jeu:Quiz` });
     await salon.send({ embeds: [embed] });
   }
   await db.setQuizTermine(q.jour);
@@ -109,7 +115,7 @@ function bilan(q, reponses) {
     .setColor(0xe2001a)
     .setTitle(`🏁 Ton score : ${reponses.filter((r) => r.correcte).length}/${q.questions.length}`)
     .setDescription(lignes.join('\n').slice(0, 4096))
-    .setFooter({ text: `Les bonnes réponses arrivent demain à ${heure}h · Classement : /classement-quiz` });
+    .setFooter({ text: `Les bonnes réponses arrivent demain à ${heure}h · Classement : /classement jeu:Quiz` });
   return { embeds: [embed] };
 }
 

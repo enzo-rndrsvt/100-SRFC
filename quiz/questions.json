@@ -85,11 +85,6 @@
     "correcte": 1
   },
   {
-    "question": "En quelle année Isidore Odorico devient-il président adjoint ?",
-    "reponses": ["1925", "1926", "1928", "1932"],
-    "correcte": 1
-  },
-  {
     "question": "Combien de Coupes de France le Stade Rennais a-t-il remportées jusqu'en 2019 ?",
     "reponses": ["Deux", "Trois", "Quatre", "Cinq"],
     "correcte": 1
@@ -327,11 +322,6 @@
   {
     "question": "Avec quel club le Stade Rennais fusionne-t-il en 1904 ?",
     "reponses": ["FC Rennais", "Stade Brestois", "US Saint-Malo", "AS Vitré"],
-    "correcte": 0
-  },
-  {
-    "question": "Quel était le surnom d'Isidore Odorico ?",
-    "reponses": ["Dodor", "Le Renard", "Le Duc", "Le Magicien"],
     "correcte": 0
   },
   {
@@ -947,11 +937,6 @@
   {
     "question": "Quel club Rennes affronte-t-il lors de son premier match de Ligue des champions ?",
     "reponses": ["Krasnodar", "Chelsea", "Séville", "Real Madrid"],
-    "correcte": 0
-  },
-  {
-    "question": "Quel est le surnom du Roazhon Park ?",
-    "reponses": ["Le Roazhon", "Le Chaudron", "La Beaujoire", "Le Vélodrome"],
     "correcte": 0
   },
   {

@@ -183,7 +183,7 @@ module.exports = {
     }
 
     // Publie, ferme et envoie les récaps selon la nouvelle situation (le match suivant est publié si besoin).
-    await sync(interaction.client);
+    await sync(interaction.client, sous === 'sync');
     await interaction.editReply('✅ Fait.');
   },
 };
