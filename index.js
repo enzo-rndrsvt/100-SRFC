@@ -2,6 +2,7 @@ require('dotenv').config({ quiet: true });
 const fs = require('node:fs');
 const path = require('node:path');
 const { Client, Collection, GatewayIntentBits } = require('discord.js');
+const db = require('./lib/db');
 
 const client = new Client({ intents: [GatewayIntentBits.Guilds] });
 
@@ -23,4 +24,5 @@ for (const file of fs.readdirSync(path.join(__dirname, 'events')).filter((f) => 
   client[event.once ? 'once' : 'on'](event.name, (...args) => event.execute(...args));
 }
 
-client.login(process.env.TOKEN);
+// La base d'abord : si elle est injoignable, le bot s'arrête sans entamer les 1000 connexions par jour que Discord autorise.
+db.init().then(() => client.login(process.env.TOKEN));

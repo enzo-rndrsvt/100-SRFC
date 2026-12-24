@@ -127,11 +127,13 @@ User=USER
 WorkingDirectory=/home/USER/100-SRFC
 ExecStart=/usr/bin/node index.js
 Restart=always
-RestartSec=10
+RestartSec=120
 
 [Install]
 WantedBy=multi-user.target
 ```
+
+`RestartSec=120` : Discord autorise 1000 connexions par jour. Un bot qui plante au démarrage et redémarre toutes les 10 secondes les épuise en quelques heures, puis reste bloqué jusqu'à 24 h.
 
 ```bash
 systemctl daemon-reload
