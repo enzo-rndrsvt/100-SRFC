@@ -97,7 +97,7 @@ async function recap(client, m) {
     .map(({ p, points }) => `<@${p.user_id}> (${p.buts_dom}-${p.buts_ext}) : **+${points}**`);
   const embed = new EmbedBuilder()
     .setTitle(`🏁 ${m.domicile} ${m.score_dom} - ${m.score_ext} ${m.exterieur}`)
-    .setDescription(`${lignes.join('\n').slice(0, 4000) || "Personne n'avait pronostiqué."}\n\nClassement : /classement`)
+    .setDescription(`${lignes.join('\n').slice(0, 4000) || "Personne n'avait pronostiqué."}\n\nClassement : /classement jeu:Pronos`)
     .setThumbnail(logo);
   await (await salon(client)).send({ embeds: [embed] });
   await db.setRecapEnvoye(m.id);

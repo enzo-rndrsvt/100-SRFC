@@ -14,7 +14,6 @@ const JEUX = {
   },
   quiz: { nom: 'Quiz', titre: '🧠 Classement du quiz', scores: (saison) => db.classementQuiz(saison) },
 };
-const PAR_DEFAUT = 'pronos';
 
 const PAR_PAGE = 10;
 const SAISON = /^\d{4}-\d{4}$/;
@@ -58,7 +57,8 @@ module.exports = {
     .addStringOption((o) =>
       o
         .setName('jeu')
-        .setDescription(`Quel classement (par défaut : ${JEUX[PAR_DEFAUT].nom})`)
+        .setDescription('Quel classement')
+        .setRequired(true)
         .addChoices(Object.entries(JEUX).map(([value, { nom }]) => ({ name: nom, value }))),
     )
     .addStringOption((o) =>
@@ -73,7 +73,7 @@ module.exports = {
   },
 
   async execute(interaction) {
-    const jeu = interaction.options.getString('jeu') ?? PAR_DEFAUT;
+    const jeu = interaction.options.getString('jeu');
     const saison = interaction.options.getString('saison') ?? saisonDe(new Date());
     if (!SAISON.test(saison)) {
       return interaction.reply({ content: '❌ Saison invalide. Format attendu : 2025-2026', flags: MessageFlags.Ephemeral });
@@ -85,7 +85,7 @@ module.exports = {
   // pas pour les autres) ; dans cette copie, les clics changent de page sur place.
   async bouton(interaction) {
     // Sans jeu dans l'id : bouton d'un message posté quand /classement n'affichait que les pronos.
-    const [, saison, numero, jeu = PAR_DEFAUT] = interaction.customId.split(':');
+    const [, saison, numero, jeu = 'pronos'] = interaction.customId.split(':');
     if (!JEUX[jeu] || !SAISON.test(saison) || !/^-?\d+$/.test(numero)) return;
     const contenu = await page(jeu, saison, Number(numero), interaction.user.id);
     if (interaction.message.flags.has(MessageFlags.Ephemeral)) return interaction.update(contenu);

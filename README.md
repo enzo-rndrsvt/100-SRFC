@@ -39,7 +39,7 @@ Les matchs et les scores viennent de l'API publique d'ESPN (non officielle, sans
 |---|---|
 | `/help` | Liste des commandes |
 | `/matchs` | Derniers résultats et prochains matchs |
-| `/classement` | Classement des pronos ou du quiz (option `jeu`), pour la saison ou une saison passée |
+| `/classement` | Classement des pronos ou du quiz (option `jeu`, obligatoire), pour la saison ou une saison passée |
 | `/mes-pronos` | Ses pronos, ses points et ses bonus/pénalités |
 | `/ticket` | Le ticket d'un de ses pronos, tamponné après le match |
 | `/conditions` | Conditions d'utilisation |

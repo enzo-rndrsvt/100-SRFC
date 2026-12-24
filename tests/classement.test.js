@@ -27,8 +27,10 @@ const clic = async (customId) => {
   return lire(res);
 };
 
-test('/classement : pronos par défaut, quiz au choix', async () => {
-  const pronos = await commande({ saison: '2026-2027' });
+test('/classement : jeu obligatoire, pronos ou quiz', async () => {
+  const [jeu] = classement.data.toJSON().options; // Discord refuse une option obligatoire placée après une facultative
+  assert.deepEqual([jeu.name, jeu.required], ['jeu', true]);
+  const pronos = await commande({ saison: '2026-2027', jeu: 'pronos' });
   assert.equal(pronos.titre, '🏆 Classement des pronos 2026-2027');
   assert.match(pronos.texte, /<@prono0>/);
   const quiz = await commande({ saison: '2026-2027', jeu: 'quiz' });
