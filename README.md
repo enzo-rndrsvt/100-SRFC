@@ -98,6 +98,7 @@ Pour que la mention fonctionne, le rôle des pronos doit être mentionnable : Pa
 | `SALON_QUIZ_ID` | Id du salon du quiz (vide : pas de quiz) |
 | `ROLE_QUIZ_ID` | Id du rôle mentionné à chaque quiz (vide : pas de mention) |
 | `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD`, `DB_NAME` | Connexion MySQL |
+| `DB_CA` | Certificat public du serveur MySQL, pour chiffrer la connexion : copie de `/var/lib/mysql/ca.pem` (ici `mysql-ca.pem`). Vide : pas de chiffrement, MySQL 8 peut alors refuser la connexion (`PUBLIC_KEY_RETRIEVAL_NOT_ALLOWED`) |
 
 **`config.json`**
 
